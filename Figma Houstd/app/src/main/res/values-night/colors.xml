@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Colors -->
+    <color name="primary_green">#8BC34A</color>
+    <color name="primary_dark">#0F2540</color>
+    <color name="accent_blue">#2D5F8A</color>
+    <color name="white">#1E1E2C</color>
+    <color name="background">#121212</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#F5F7FA</color>
+    <color name="text_secondary">#8E99A4</color>
+    <color name="text_hint">#5B6871</color>
+
+    <!-- Tab/Input Colors -->
+    <color name="tab_unselected_text">#8E99A4</color>
+    <color name="tab_container_bg">#2C2C3E</color>
+
+    <!-- Admin card backgrounds (Darken them) -->
+    <color name="admin_card_bg">#1B3320</color>
+    <color name="admin_card2_bg">#1B2E3D</color>
+    <color name="admin_card3_bg">#332D1B</color>
+    <color name="admin_card4_bg">#1B1C33</color>
+
+    <!-- Misc -->
+    <color name="star_yellow">#F5A623</color>
+    <color name="error_red">#FF453A</color>
+    <color name="divider">#2C2C2E</color>
+    <color name="card_shadow">#40000000</color>
+
+    <!-- Aliases -->
+    <color name="divider_color">#2C2C2E</color>
+    <color name="error_color">#FF453A</color>
+    <color name="card_bg">#1C1C1E</color>
+    <color name="text_on_primary">#121212</color>
+    <color name="primary_green_dark">#A8D86B</color>
+
+    <!-- Primary Colors -->
+    <color name="navy_primary">#2D5F8A</color>
+    <color name="navy_dark">#121212</color>
+    <color name="navy_light">#4A90E2</color>
+
+    <!-- Green Accent -->
+    <color name="green_primary">#8BC34A</color>
+    <color name="green_dark">#A8D86B</color>
+    <color name="green_light">#C5E1A5</color>
+
+    <!-- Background -->
+    <color name="bg_white">#1C1C1E</color>
+    <color name="bg_light_gray">#121212</color>
+    <color name="bg_card">#1C1C1E</color>
+    <color name="bg_input">#2C2C2E</color>
+
+    <!-- Text -->
+    <color name="text_white">#F5F7FA</color>
+    <color name="text_green">#8BC34A</color>
+
+    <!-- Status -->
+    <color name="success_green">#32D74B</color>
+    <color name="warning_orange">#FF9F0A</color>
+
+    <!-- Bottom Nav -->
+    <color name="bottom_nav_active">#8BC34A</color>
+    <color name="bottom_nav_inactive">#8E99A4</color>
+
+    <!-- Chat -->
+    <color name="chat_bubble_sent">#8BC34A</color>
+    <color name="chat_bubble_received">#2C2C2E</color>
+    <color name="chat_bot_bg">#2D5F8A</color>
+
+    <!-- Admin -->
+    <color name="admin_card_blue">#1B2E3D</color>
+    <color name="admin_card_green">#1B3320</color>
+    <color name="admin_card_orange">#332D1B</color>
+    <color name="admin_card_red">#331B1B</color>
+    <color name="admin_card_purple">#2A1B33</color>
+</resources>

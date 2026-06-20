@@ -1,0 +1,67 @@
+com.houstd.app-navigation-fragment-2.7.6-0 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\0496bc35a20ff8889894975840a42228\transformed\navigation-fragment-2.7.6\res
+com.houstd.app-savedstate-1.2.1-1 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\09105ff509fd54a92a41067aa5653918\transformed\savedstate-1.2.1\res
+com.houstd.app-navigation-ui-ktx-2.7.6-2 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\09dc95ba0ab1c6393e28c4e3d004e989\transformed\navigation-ui-ktx-2.7.6\res
+com.houstd.app-navigation-common-2.7.6-3 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\0c17fa0e1c991a824acf25dea58d62fd\transformed\navigation-common-2.7.6\res
+com.houstd.app-appcompat-1.6.1-4 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\1390ed0e93696117e0bd1340aa2458d6\transformed\appcompat-1.6.1\res
+com.houstd.app-window-1.0.0-5 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\20f68a6c67f1aeff3122ed90514d51c7\transformed\window-1.0.0\res
+com.houstd.app-core-ktx-1.12.0-6 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\2acbe4481b7fc8c5f50b265534157997\transformed\core-ktx-1.12.0\res
+com.houstd.app-emoji2-1.2.0-7 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\2ae845919254fd1c61ba530851d4711d\transformed\emoji2-1.2.0\res
+com.houstd.app-work-runtime-ktx-2.9.0-8 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\35834be774dd43b832c5ed93cd946b8a\transformed\work-runtime-ktx-2.9.0\res
+com.houstd.app-navigation-runtime-2.7.6-9 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\37d3b2c6e7e65ff5d90d85e6f9121cc1\transformed\navigation-runtime-2.7.6\res
+com.houstd.app-osmdroid-android-6.1.18-10 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\37f244ada4b28fb0936e070d78781149\transformed\osmdroid-android-6.1.18\res
+com.houstd.app-material-1.11.0-11 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\3a347358b13a1901f4709358b2ed9945\transformed\material-1.11.0\res
+com.houstd.app-navigation-common-ktx-2.7.6-12 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\3ba6617b97f0eb83ed80c003d5063126\transformed\navigation-common-ktx-2.7.6\res
+com.houstd.app-core-splashscreen-1.0.1-13 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\42527fa37066521ac26131454726c72b\transformed\core-splashscreen-1.0.1\res
+com.houstd.app-fragment-ktx-1.6.2-14 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\42e428b97e2bfc27ddcc016bd0f291e9\transformed\fragment-ktx-1.6.2\res
+com.houstd.app-navigation-ui-2.7.6-15 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\4386803e9a0c0b91d93ae9ddb8fef168\transformed\navigation-ui-2.7.6\res
+com.houstd.app-biometric-1.1.0-16 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\4ef0423fab5802ecbc83ae3d2fb79271\transformed\biometric-1.1.0\res
+com.houstd.app-room-runtime-2.5.2-17 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\51524a1927becf29bfdfcf8308240e33\transformed\room-runtime-2.5.2\res
+com.houstd.app-coordinatorlayout-1.1.0-18 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\585a83745d6f9e1fac22fc0bb53982d6\transformed\coordinatorlayout-1.1.0\res
+com.houstd.app-lifecycle-viewmodel-ktx-2.7.0-19 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\5967ca13f047e3cf271ce783e6fb9de9\transformed\lifecycle-viewmodel-ktx-2.7.0\res
+com.houstd.app-annotation-experimental-1.3.0-20 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\5d7b28e2c337942c251313b95151289f\transformed\annotation-experimental-1.3.0\res
+com.houstd.app-library-4.0.0-21 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\res
+com.houstd.app-preference-1.2.1-22 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\692cc6aa2b930d4bdbdd907cae9c39ee\transformed\preference-1.2.1\res
+com.houstd.app-play-services-basement-16.0.1-23 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\69e82d996e79efc00ee360e94df9df86\transformed\play-services-basement-16.0.1\res
+com.houstd.app-cardview-1.0.0-24 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\7192bc092133145dc42fdafeebe5edee\transformed\cardview-1.0.0\res
+com.houstd.app-profileinstaller-1.3.0-25 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\res
+com.houstd.app-lifecycle-runtime-2.7.0-26 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\7940096e3e98252c892440d3f2c3373f\transformed\lifecycle-runtime-2.7.0\res
+com.houstd.app-lifecycle-livedata-2.7.0-27 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\79c948d5a563d256f9c321ca2d8c85c7\transformed\lifecycle-livedata-2.7.0\res
+com.houstd.app-glide-4.16.0-28 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\8094bc9a6366d222b0677389c0d82d2b\transformed\glide-4.16.0\res
+com.houstd.app-swiperefreshlayout-1.1.0-29 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\82504041c7c2d8eefa1742e9fce3b836\transformed\swiperefreshlayout-1.1.0\res
+com.houstd.app-sqlite-2.3.1-30 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\84eb9a986387c032491b8e9087d2877d\transformed\sqlite-2.3.1\res
+com.houstd.app-appcompat-resources-1.6.1-31 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\8605a899b8773ac145ece6082f168511\transformed\appcompat-resources-1.6.1\res
+com.houstd.app-emoji2-views-helper-1.2.0-32 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\8848a2782bf9a6bb6a60c97957b5d2ed\transformed\emoji2-views-helper-1.2.0\res
+com.houstd.app-constraintlayout-2.1.4-33 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\899eb6999f1668ce0807a12ae7b79a42\transformed\constraintlayout-2.1.4\res
+com.houstd.app-lifecycle-livedata-core-ktx-2.7.0-34 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\8a02bfbf57225495d28188bfdbf0f5f9\transformed\lifecycle-livedata-core-ktx-2.7.0\res
+com.houstd.app-slidingpanelayout-1.2.0-35 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\90296e8df66f3e17f65f5ffac6c21631\transformed\slidingpanelayout-1.2.0\res
+com.houstd.app-lifecycle-viewmodel-2.7.0-36 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\914177849f88652c8b10113371a0cf60\transformed\lifecycle-viewmodel-2.7.0\res
+com.houstd.app-viewpager2-1.1.0-beta02-37 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\94b82b4bee1c6e5004f43eee5c655141\transformed\viewpager2-1.1.0-beta02\res
+com.houstd.app-lifecycle-viewmodel-savedstate-2.7.0-38 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\a157c9b4883a01cf0c2cc48d1b8f08ea\transformed\lifecycle-viewmodel-savedstate-2.7.0\res
+com.houstd.app-recyclerview-1.3.2-39 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\a286005766a00c1147a772b3d59f790b\transformed\recyclerview-1.3.2\res
+com.houstd.app-room-ktx-2.5.2-40 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\aadb04384dc66f19c8d0c0534ae0fb4f\transformed\room-ktx-2.5.2\res
+com.houstd.app-lifecycle-livedata-core-2.7.0-41 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\ab49a795ee8f8e9fbe38869e9ae78d2f\transformed\lifecycle-livedata-core-2.7.0\res
+com.houstd.app-lifecycle-service-2.7.0-42 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\ae05df1771b374db1007de872b3bd909\transformed\lifecycle-service-2.7.0\res
+com.houstd.app-core-runtime-2.2.0-43 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\b142b6c20290fb766ef825d652df3fe1\transformed\core-runtime-2.2.0\res
+com.houstd.app-fragment-1.6.2-44 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\ba479c5364b9226e41bd32845a53df1b\transformed\fragment-1.6.2\res
+com.houstd.app-lifecycle-livedata-ktx-2.7.0-45 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\c0294535b50ee8a6645b14dd8894c87d\transformed\lifecycle-livedata-ktx-2.7.0\res
+com.houstd.app-preference-ktx-1.2.1-46 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\c8a805952b19f0aee3e0a64090dd410a\transformed\preference-ktx-1.2.1\res
+com.houstd.app-lifecycle-process-2.7.0-47 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\c9ce0b67a1cd31c1dda71517af8d7473\transformed\lifecycle-process-2.7.0\res
+com.houstd.app-customview-poolingcontainer-1.0.0-48 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d2078c2e1f3b33ea1c4e55b950d28397\transformed\customview-poolingcontainer-1.0.0\res
+com.houstd.app-work-runtime-2.9.0-49 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\res
+com.houstd.app-sqlite-framework-2.3.1-50 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d5f4fb37634bcafb17c9ef1a35d062a9\transformed\sqlite-framework-2.3.1\res
+com.houstd.app-startup-runtime-1.1.1-51 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d87d2cc011329dbc6915f58ad22ea6eb\transformed\startup-runtime-1.1.1\res
+com.houstd.app-core-1.12.0-52 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\db3f6b8020888a7f113f2982cc217484\transformed\core-1.12.0\res
+com.houstd.app-navigation-fragment-ktx-2.7.6-53 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\db821e5d18cc9a7f17a44abfa75ca197\transformed\navigation-fragment-ktx-2.7.6\res
+com.houstd.app-lifecycle-runtime-ktx-2.7.0-54 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\df9bf8b477c7e5223843375ddd94138f\transformed\lifecycle-runtime-ktx-2.7.0\res
+com.houstd.app-savedstate-ktx-1.2.1-55 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\e184f8793a161536c01379421d5808c7\transformed\savedstate-ktx-1.2.1\res
+com.houstd.app-transition-1.4.1-56 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\e2c7e7bc29ba70224650924f17ce0092\transformed\transition-1.4.1\res
+com.houstd.app-activity-ktx-1.8.2-57 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\e518fc09e9ebadc456c06404b092f124\transformed\activity-ktx-1.8.2\res
+com.houstd.app-navigation-runtime-ktx-2.7.6-58 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\f5c1b7e39c99f9879a7f0f7ec0716211\transformed\navigation-runtime-ktx-2.7.6\res
+com.houstd.app-activity-1.8.2-59 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\f7b882c152d7c18f4ac24bfc93bafd12\transformed\activity-1.8.2\res
+com.houstd.app-drawerlayout-1.1.1-60 C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\fc1fa3c9bb04819bb481e180355a8187\transformed\drawerlayout-1.1.1\res
+com.houstd.app-resValues-61 C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\build\generated\res\resValues\debug
+com.houstd.app-packageDebugResources-62 C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.houstd.app-packageDebugResources-63 C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.houstd.app-merged_res-64 C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\build\intermediates\merged_res\debug
+com.houstd.app-debug-65 C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\debug\res
+com.houstd.app-main-66 C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\res

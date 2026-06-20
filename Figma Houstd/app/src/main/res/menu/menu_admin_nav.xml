@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_dashboard"
+        android:icon="@drawable/ic_home"
+        android:title="Dashboard"/>
+    <item android:id="@+id/nav_users"
+        android:icon="@drawable/ic_profile"
+        android:title="Users"/>
+    <item android:id="@+id/nav_requests"
+        android:icon="@drawable/ic_requests"
+        android:title="Requests"/>
+    <item android:id="@+id/nav_properties"
+        android:icon="@drawable/ic_building"
+        android:title="Properties"/>
+    <item android:id="@+id/nav_more"
+        android:icon="@drawable/ic_chat"
+        android:title="Messages"/>
+</menu>

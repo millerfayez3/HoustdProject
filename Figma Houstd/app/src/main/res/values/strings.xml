@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Houstd</string>
+    <string name="app_version">v.1.0</string>
+    <string name="made_with_love">Made with love</string>
+    <string name="btn_lets_start">let\'s start</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Find best place\nto stay in </string>
+    <string name="onboarding_highlight_1">good price</string>
+    <string name="onboarding_body">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed.</string>
+    <string name="btn_next">Next</string>
+    <string name="btn_skip">skip</string>
+
+    <!-- Auth -->
+    <string name="sign_in_title">Let\'s Sign In</string>
+    <string name="sign_in_subtitle">quis nostrud exercitation ullamco laboris nisi ut</string>
+    <string name="tab_student">Student</string>
+    <string name="tab_owner">Owner</string>
+    <string name="hint_email">jonathan@email.com</string>
+    <string name="hint_password">••••••••</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="btn_login">Login</string>
+    <string name="divider_or">OR</string>
+    <string name="no_account">Don\'t have an account?</string>
+    <string name="register">Register</string>
+
+    <!-- Register -->
+    <string name="create_account">Create your account</string>
+    <string name="register_subtitle">quis nostrud exercitation ullamco laboris nisi ut</string>
+    <string name="hint_full_name">Full name</string>
+    <string name="hint_phone">+62 112-3288-9111</string>
+    <string name="btn_register">Register</string>
+    <string name="terms_of_service">Terms of service</string>
+
+    <!-- OTP -->
+    <string name="enter_the_code">Enter the </string>
+    <string name="enter_the_code_bold">code</string>
+    <string name="otp_subtitle">Enter the 4 digit code that we just sent to\njonathan@email.com</string>
+    <string name="btn_submit_otp">Submit OTP</string>
+    <string name="did_not_receive">Didn\'t receive the OTP? </string>
+    <string name="resend_otp">Resend OTP</string>
+
+    <!-- Home - Student -->
+    <string name="greeting_hey">Hey, </string>
+    <string name="greeting_explore">Let\'s start exploring</string>
+    <string name="search_hint">Search House, Apartment, etc</string>
+    <string name="featured_estates">Featured Estates</string>
+    <string name="view_all">view all</string>
+    <string name="top_locations">Top Locations</string>
+    <string name="explore">explore</string>
+    <string name="explore_nearby">Explore Nearby Estates</string>
+    <string name="filter_all">All</string>
+    <string name="filter_house">House</string>
+    <string name="filter_apartment">Apartment</string>
+    <string name="promo_title">New Year Sale!</string>
+    <string name="promo_subtitle">provides world-class services for Students</string>
+
+    <!-- Property Detail -->
+    <string name="btn_submit_rent">Submit Rent Request</string>
+    <string name="location_facilities">Location &amp; Public Facilities</string>
+    <string name="view_all_on_map">View all on map</string>
+    <string name="reviews">Reviews</string>
+    <string name="view_all_reviews">View all reviews</string>
+    <string name="per_month">/month</string>
+
+    <!-- Reviews -->
+    <string name="all_reviews">All reviews</string>
+    <string name="user_reviews">User reviews</string>
+
+    <!-- Transaction -->
+    <string name="transaction_summary">Transaction summary</string>
+    <string name="payment_detail">Payment Detail</string>
+    <string name="period_time">Period time</string>
+    <string name="monthly_payment">Monthly payment</string>
+    <string name="total">Total</string>
+    <string name="payment_method">Payment Method</string>
+    <string name="btn_change">change</string>
+    <string name="btn_pay_rent">Pay rent</string>
+
+    <!-- Success -->
+    <string name="request_submitted">Request Submitted </string>
+    <string name="successfully">successfully</string>
+    <string name="transaction_success">Your transaction is </string>
+    <string name="success">success</string>
+    <string name="edits_submitted">Edits Submitted </string>
+    <string name="property_submitted">New Property\nsubmitted </string>
+    <string name="success_body">Lorem ipsum dolor sit amet, consectetur.</string>
+    <string name="btn_continue_exploring">Continue Exploring</string>
+    <string name="btn_back_to_home">Back to Home</string>
+    <string name="btn_student_requests">Student Requests</string>
+
+    <!-- Favorites -->
+    <string name="favorite_estates">Favorite Estates</string>
+    <string name="favorites_empty_title">Your favorite page is</string>
+    <string name="favorites_empty_bold">empty</string>
+    <string name="favorites_empty_body">Click add button above to start exploring and choose your favorite estates.</string>
+
+    <!-- Notifications -->
+    <string name="notifications">Notifications</string>
+    <string name="today">Today</string>
+    <string name="older_notifications">Older notifications</string>
+    <string name="btn_pay_now">Pay Now</string>
+
+    <!-- Profile -->
+    <string name="profile">Profile</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="change_password">Change Password</string>
+    <string name="btn_update_profile">Update Profile</string>
+    <string name="btn_update_password">Update Password</string>
+    <string name="btn_unlink_google">Unlink</string>
+    <string name="btn_link_facebook">Link</string>
+    <string name="label_listings">Listings</string>
+    <string name="label_sold">Sold</string>
+    <string name="label_reviews">Reviews</string>
+    <string name="label_current_password">Current Password</string>
+    <string name="label_new_password">New Password</string>
+    <string name="label_confirm_password">Confirm New password</string>
+    <string name="transactions">transactions</string>
+
+    <!-- Owner -->
+    <string name="your_apartments">Your Apartments</string>
+    <string name="requests">Requests</string>
+    <string name="add_new">Add New</string>
+    <string name="owner_reviews">Reviews</string>
+    <string name="students_requests">Students Requests</string>
+    <string name="request_details">Request Details</string>
+    <string name="btn_accept_booking">Accept &amp; Confirm Booking</string>
+    <string name="requester">Requester</string>
+
+    <!-- Add Property -->
+    <string name="add_new_property">Add New Property</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="unit_information">Unit Information</string>
+    <string name="hint_unit_name">Unit Name</string>
+    <string name="hint_property_type">Property Type</string>
+    <string name="full_address">Full Address</string>
+    <string name="hint_governorate">Governorate</string>
+    <string name="hint_area">Area</string>
+    <string name="hint_street">Street</string>
+    <string name="hint_building_no">Building No.</string>
+    <string name="hint_floor">Floor</string>
+    <string name="allowed_gender">Allowed Gender</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="room_bed_details">Room &amp; Bed Details</string>
+    <string name="hint_rooms">Number of Rooms</string>
+    <string name="hint_beds">Number of Beds in This Room</string>
+    <string name="hint_price_per_bed">Price per Bed (Monthly)</string>
+    <string name="hint_bed_type">Bed Type</string>
+    <string name="utilities_included">Utilities Included</string>
+    <string name="utility_wifi">Wifi</string>
+    <string name="utility_ac">Air Conditioning</string>
+    <string name="utility_fridge">Refrigerator</string>
+    <string name="utility_washing">Washing Machine</string>
+    <string name="utility_none">No Utilities</string>
+    <string name="same_beds_utilities">All Rooms Have Same Number Of Beds And Utilities</string>
+    <string name="btn_add_room">+ Add different Room</string>
+    <string name="rules_policies">Rules &amp; Policies</string>
+    <string name="hint_min_stay">Minimum Stay (Months)</string>
+    <string name="hint_security_deposit">Security Deposit Amount</string>
+    <string name="hint_payment_type">Payment Type (Deposit / Monthly)</string>
+    <string name="media_upload">Media Upload</string>
+    <string name="upload_photos">Upload Property Photos</string>
+    <string name="upload_photos_hint">Add at least 3 photos (JPG / PNG, max 5MB each)</string>
+    <string name="visitors_allowed">Are Visitors Allowed ?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="btn_submit_property">Submit Property</string>
+
+    <!-- Admin -->
+    <string name="admin_dashboard">Dashboard</string>
+    <string name="admin_users">Users</string>
+    <string name="admin_requests">Requests</string>
+    <string name="admin_scans">Scans</string>
+    <string name="admin_more">More</string>
+    <string name="total_users">Total Users</string>
+    <string name="total_properties">Properties</string>
+    <string name="pending_requests">Pending</string>
+    <string name="approved_scans">Approved</string>
+    <string name="all_users">All Users</string>
+    <string name="pending_scans">Pending Scans</string>
+    <string name="btn_approve">Approve</string>
+    <string name="btn_reject">Reject</string>
+    <string name="admin_label">Admin</string>
+    <string name="system_control">Full System Control</string>
+    <string name="btn_logout">Logout</string>
+    <string name="scan_visible">Visible</string>
+    <string name="scan_hidden">Hidden</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_header_illustration">Header illustration</string>
+    <string name="cd_email_icon">Email icon</string>
+    <string name="cd_lock_icon">Lock icon</string>
+    <string name="cd_toggle_password">Toggle password visibility</string>
+    <string name="cd_google_icon">Google</string>
+    <string name="cd_facebook_icon">Facebook</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_notification">Notifications</string>
+    <string name="cd_profile_avatar">Profile avatar</string>
+    <string name="cd_property_image">Property image</string>
+    <string name="cd_heart">Favorite</string>
+    <string name="cd_share">Share</string>
+    <string name="cd_edit">Edit</string>
+</resources>

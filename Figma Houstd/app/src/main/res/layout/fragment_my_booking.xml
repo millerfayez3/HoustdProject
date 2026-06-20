@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Header -->
+        <View android:id="@+id/headerBg"
+            android:layout_width="0dp" android:layout_height="180dp"
+            android:background="@drawable/ic_header_illustration"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Greeting -->
+        <TextView android:id="@+id/tvGreetingHey"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="48dp" android:layout_marginStart="24dp"
+            android:text="Hey, " android:textColor="@color/text_primary"
+            android:textSize="22sp" android:fontFamily="@font/inter_regular"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <TextView android:id="@+id/tvGreetingName"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Jonathan!" android:textColor="@color/text_primary"
+            android:textSize="22sp" android:fontFamily="@font/inter_bold"
+            app:layout_constraintTop_toTopOf="@id/tvGreetingHey"
+            app:layout_constraintBottom_toBottomOf="@id/tvGreetingHey"
+            app:layout_constraintStart_toEndOf="@id/tvGreetingHey" />
+
+        <ImageButton android:id="@+id/btnNotification"
+            android:layout_width="40dp" android:layout_height="40dp"
+            android:layout_marginTop="44dp" android:layout_marginEnd="8dp"
+            android:background="@drawable/bg_circle_white"
+            android:src="@drawable/ic_notification" android:padding="8dp"
+            android:contentDescription="Notifications"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/ivAvatar" />
+
+        <ImageView android:id="@+id/ivAvatar"
+            android:layout_width="40dp" android:layout_height="40dp"
+            android:layout_marginTop="44dp" android:layout_marginEnd="24dp"
+            android:background="@drawable/placeholder_avatar"
+            android:scaleType="centerCrop" android:contentDescription="Profile"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:clickable="true" android:focusable="true" />
+
+        <!-- My Bookings label -->
+        <TextView android:id="@+id/tvBookingsLabel"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:layout_marginStart="24dp"
+            android:text="My Bookings"
+            android:textColor="@color/text_primary" android:textSize="16sp"
+            android:fontFamily="@font/inter_bold"
+            app:layout_constraintTop_toBottomOf="@id/headerBg"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- Booking Status Tabs -->
+        <HorizontalScrollView
+            android:id="@+id/statusScroll"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:scrollbars="none"
+            app:layout_constraintTop_toBottomOf="@id/tvBookingsLabel"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView android:id="@+id/filterAll"
+                    android:layout_width="wrap_content" android:layout_height="34dp"
+                    android:background="@drawable/bg_chip_selected"
+                    android:text="All" android:textColor="@color/white"
+                    android:textSize="12sp" android:fontFamily="@font/inter_semibold"
+                    android:paddingStart="14dp" android:paddingEnd="14dp"
+                    android:gravity="center" android:layout_marginEnd="8dp"
+                    android:clickable="true" android:focusable="true" />
+
+                <TextView android:id="@+id/filterPending"
+                    android:layout_width="wrap_content" android:layout_height="34dp"
+                    android:background="@drawable/bg_chip_unselected"
+                    android:text="Pending" android:textColor="@color/text_secondary"
+                    android:textSize="12sp" android:fontFamily="@font/inter_regular"
+                    android:paddingStart="14dp" android:paddingEnd="14dp"
+                    android:gravity="center" android:layout_marginEnd="8dp"
+                    android:clickable="true" android:focusable="true" />
+
+                <TextView android:id="@+id/filterApproved"
+                    android:layout_width="wrap_content" android:layout_height="34dp"
+                    android:background="@drawable/bg_chip_unselected"
+                    android:text="Approved" android:textColor="@color/text_secondary"
+                    android:textSize="12sp" android:fontFamily="@font/inter_regular"
+                    android:paddingStart="14dp" android:paddingEnd="14dp"
+                    android:gravity="center"
+                    android:clickable="true" android:focusable="true" />
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <!-- Bookings List -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvBookings"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="16dp"
+            android:nestedScrollingEnabled="false"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            app:layout_constraintTop_toBottomOf="@id/statusScroll"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

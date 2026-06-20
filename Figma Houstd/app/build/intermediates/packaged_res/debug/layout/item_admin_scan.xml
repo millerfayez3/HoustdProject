@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="16dp"
+    android:layout_marginEnd="16dp"
+    android:layout_marginBottom="12dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp"
+    app:cardBackgroundColor="@color/white">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp">
+
+        <!-- Property Image -->
+        <ImageView android:id="@+id/ivPropertyImage"
+            android:layout_width="72dp" android:layout_height="72dp"
+            android:background="@drawable/placeholder_property" android:scaleType="centerCrop"
+            android:contentDescription="Property"
+            app:layout_constraintTop_toTopOf="parent" app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"/>
+
+        <!-- Info -->
+        <TextView android:id="@+id/tvPropertyName"
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:text="Hotel Tower" android:textColor="@color/text_primary"
+            android:textSize="14sp" android:fontFamily="@font/inter_bold"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toEndOf="@id/ivPropertyImage"
+            app:layout_constraintEnd_toStartOf="@id/tvStatus"/>
+
+        <TextView android:id="@+id/tvOwner"
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_marginStart="12dp" android:layout_marginTop="4dp"
+            android:text="Owner: Ahmed Ali" android:textColor="@color/text_secondary"
+            android:textSize="12sp" android:fontFamily="@font/inter_regular"
+            app:layout_constraintTop_toBottomOf="@id/tvPropertyName"
+            app:layout_constraintStart_toEndOf="@id/ivPropertyImage"
+            app:layout_constraintEnd_toStartOf="@id/tvStatus"/>
+
+        <!-- Action buttons -->
+        <LinearLayout android:id="@+id/actionsContainer"
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_marginStart="12dp" android:layout_marginTop="8dp"
+            android:orientation="horizontal"
+            app:layout_constraintTop_toBottomOf="@id/tvOwner"
+            app:layout_constraintStart_toEndOf="@id/ivPropertyImage"
+            app:layout_constraintEnd_toStartOf="@id/tvStatus">
+
+            <Button android:id="@+id/btnApprove"
+                android:layout_width="wrap_content" android:layout_height="32dp"
+                android:background="@drawable/bg_btn_primary"
+                android:text="@string/btn_approve" android:textColor="@color/white"
+                android:textSize="12sp" android:fontFamily="@font/inter_semibold"
+                android:paddingStart="12dp" android:paddingEnd="12dp"
+                android:stateListAnimator="@null" android:layout_marginEnd="8dp"/>
+
+            <Button android:id="@+id/btnReject"
+                android:layout_width="wrap_content" android:layout_height="32dp"
+                android:background="@drawable/bg_btn_outlined"
+                android:text="@string/btn_reject" android:textColor="@color/primary_green"
+                android:textSize="12sp" android:fontFamily="@font/inter_semibold"
+                android:paddingStart="12dp" android:paddingEnd="12dp"
+                android:stateListAnimator="@null"/>
+        </LinearLayout>
+
+        <!-- Status badge -->
+        <TextView android:id="@+id/tvStatus"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:background="@drawable/bg_timer"
+            android:text="Pending" android:textColor="@color/text_primary"
+            android:textSize="11sp" android:fontFamily="@font/inter_semibold"
+            android:paddingStart="8dp" android:paddingEnd="8dp"
+            android:paddingTop="4dp" android:paddingBottom="4dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>

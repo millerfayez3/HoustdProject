@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Header Background -->
+        <View
+            android:id="@+id/headerBg"
+            android:layout_width="0dp"
+            android:layout_height="180dp"
+            android:background="@drawable/ic_header_illustration"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- Greeting Text -->
+        <TextView
+            android:id="@+id/tvGreetingHey"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="48dp"
+            android:layout_marginStart="24dp"
+            android:text="Hey, "
+            android:textColor="@color/white"
+            android:textSize="22sp"
+            android:fontFamily="@font/inter_regular"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"/>
+
+        <TextView
+            android:id="@+id/tvGreetingName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Jonathan!"
+            android:textColor="@color/white"
+            android:textSize="22sp"
+            android:fontFamily="@font/inter_bold"
+            android:textStyle="bold"
+            app:layout_constraintTop_toTopOf="@id/tvGreetingHey"
+            app:layout_constraintBottom_toBottomOf="@id/tvGreetingHey"
+            app:layout_constraintStart_toEndOf="@id/tvGreetingHey"/>
+
+        <TextView
+            android:id="@+id/tvGreetingSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_marginStart="24dp"
+            android:text="@string/greeting_explore"
+            android:textColor="#D9E2EC"
+            android:textSize="14sp"
+            android:fontFamily="@font/inter_regular"
+            app:layout_constraintTop_toBottomOf="@id/tvGreetingHey"
+            app:layout_constraintStart_toStartOf="parent"/>
+
+        <!-- Notification button -->
+        <ImageButton
+            android:id="@+id/btnNotification"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="44dp"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/bg_circle_white"
+            android:src="@drawable/ic_notification"
+            android:padding="8dp"
+            android:contentDescription="@string/cd_notification"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/ivAvatar"/>
+
+        <!-- Avatar -->
+        <ImageView
+            android:id="@+id/ivAvatar"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="44dp"
+            android:layout_marginEnd="24dp"
+            android:background="@drawable/placeholder_avatar"
+            android:scaleType="centerCrop"
+            android:contentDescription="@string/cd_profile_avatar"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- Overlapping Search Bar CardView -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/searchContainer"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="24dp"
+            android:layout_marginEnd="24dp"
+            app:cardCornerRadius="25dp"
+            app:cardElevation="6dp"
+            app:cardBackgroundColor="@color/white"
+            app:layout_constraintTop_toBottomOf="@id/headerBg"
+            app:layout_constraintBottom_toBottomOf="@id/headerBg"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_gravity="center_vertical|start"
+                    android:layout_marginStart="16dp"
+                    android:src="@drawable/ic_search"
+                    app:tint="@color/text_secondary"
+                    android:contentDescription="@string/search_hint"/>
+
+                <EditText
+                    android:id="@+id/etSearch"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@android:color/transparent"
+                    android:hint="@string/search_hint"
+                    android:textColorHint="@color/text_hint"
+                    android:textColor="@color/text_primary"
+                    android:textSize="13sp"
+                    android:paddingStart="48dp"
+                    android:paddingEnd="16dp"
+                    android:inputType="text"
+                    android:singleLine="true"
+                    android:focusable="false"
+                    android:clickable="true"
+                    android:fontFamily="@font/inter_regular"/>
+            </FrameLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- AI Suggestions -->
+        <HorizontalScrollView
+            android:id="@+id/aiSuggestionsScroll"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp"
+            android:scrollbars="none"
+            android:clipToPadding="false"
+            app:layout_constraintTop_toBottomOf="@id/searchContainer"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:src="@android:drawable/ic_menu_sort_by_size"
+                    app:tint="@color/primary_green"
+                    android:layout_marginEnd="8dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="AI Suggestions:"
+                    android:textColor="@color/primary_green"
+                    android:textSize="12sp"
+                    android:fontFamily="@font/inter_bold"
+                    android:layout_marginEnd="8dp"/>
+
+                <TextView
+                    android:id="@+id/aiSuggest1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:background="@drawable/bg_chip_unselected"
+                    android:text="Affordable room for male"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp"
+                    android:fontFamily="@font/inter_regular"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:gravity="center"
+                    android:layout_marginEnd="8dp"
+                    android:clickable="true"
+                    android:focusable="true"/>
+
+                <TextView
+                    android:id="@+id/aiSuggest2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:background="@drawable/bg_chip_unselected"
+                    android:text="Female apartment in city"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp"
+                    android:fontFamily="@font/inter_regular"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:gravity="center"
+                    android:layout_marginEnd="8dp"
+                    android:clickable="true"
+                    android:focusable="true"/>
+
+                <TextView
+                    android:id="@+id/aiSuggest3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:background="@drawable/bg_chip_unselected"
+                    android:text="Spacious with multiple rooms"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp"
+                    android:fontFamily="@font/inter_regular"
+                    android:paddingStart="12dp"
+                    android:paddingEnd="12dp"
+                    android:gravity="center"
+                    android:clickable="true"
+                    android:focusable="true"/>
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <!-- Featured Estates Label -->
+        <TextView
+            android:id="@+id/tvFeaturedLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginStart="24dp"
+            android:text="@string/featured_estates"
+            android:textColor="@color/navy_primary"
+            android:textSize="18sp"
+            android:fontFamily="@font/inter_bold"
+            android:textStyle="bold"
+            app:layout_constraintTop_toBottomOf="@id/aiSuggestionsScroll"
+            app:layout_constraintStart_toStartOf="parent"/>
+
+        <TextView
+            android:id="@+id/tvViewAllFeatured"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/view_all"
+            android:textColor="@color/primary_green"
+            android:textSize="13sp"
+            android:fontFamily="@font/inter_semibold"
+            android:clickable="true"
+            android:focusable="true"
+            app:layout_constraintTop_toTopOf="@id/tvFeaturedLabel"
+            app:layout_constraintBottom_toBottomOf="@id/tvFeaturedLabel"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginEnd="24dp"/>
+
+        <!-- Featured estates horizontal RecyclerView -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvFeatured"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp"
+            android:clipToPadding="false"
+            android:orientation="horizontal"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            app:layout_constraintTop_toBottomOf="@id/tvFeaturedLabel"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- Top Locations label -->
+        <TextView
+            android:id="@+id/tvTopLocationsLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginStart="24dp"
+            android:text="@string/top_locations"
+            android:textColor="@color/navy_primary"
+            android:textSize="18sp"
+            android:fontFamily="@font/inter_bold"
+            android:textStyle="bold"
+            app:layout_constraintTop_toBottomOf="@id/rvFeatured"
+            app:layout_constraintStart_toStartOf="parent"/>
+
+        <TextView
+            android:id="@+id/tvExplore"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/explore"
+            android:textColor="@color/primary_green"
+            android:textSize="13sp"
+            android:fontFamily="@font/inter_semibold"
+            android:clickable="true"
+            android:focusable="true"
+            app:layout_constraintTop_toTopOf="@id/tvTopLocationsLabel"
+            app:layout_constraintBottom_toBottomOf="@id/tvTopLocationsLabel"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginEnd="24dp"/>
+
+        <!-- Top Locations horizontal RecyclerView -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvTopLocations"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp"
+            android:clipToPadding="false"
+            android:orientation="horizontal"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            app:layout_constraintTop_toBottomOf="@id/tvTopLocationsLabel"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- Nearby Estates label -->
+        <TextView
+            android:id="@+id/tvNearbyLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginStart="24dp"
+            android:text="@string/explore_nearby"
+            android:textColor="@color/navy_primary"
+            android:textSize="18sp"
+            android:fontFamily="@font/inter_bold"
+            android:textStyle="bold"
+            app:layout_constraintTop_toBottomOf="@id/rvTopLocations"
+            app:layout_constraintStart_toStartOf="parent"/>
+
+        <!-- Filter chips -->
+        <HorizontalScrollView
+            android:id="@+id/filterScroll"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp"
+            android:scrollbars="none"
+            app:layout_constraintTop_toBottomOf="@id/tvNearbyLabel"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <LinearLayout
+                android:id="@+id/filterContainer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView android:id="@+id/filterAll"
+                    android:layout_width="wrap_content" android:layout_height="36dp"
+                    android:background="@drawable/bg_chip_selected"
+                    android:text="All" android:textColor="@color/white"
+                    android:textSize="13sp" android:fontFamily="@font/inter_semibold"
+                    android:paddingStart="16dp" android:paddingEnd="16dp"
+                    android:gravity="center" android:layout_marginEnd="8dp"
+                    android:clickable="true" android:focusable="true"/>
+
+                <TextView android:id="@+id/filterHouse"
+                    android:layout_width="wrap_content" android:layout_height="36dp"
+                    android:background="@drawable/bg_chip_unselected"
+                    android:text="House" android:textColor="@color/text_secondary"
+                    android:textSize="13sp" android:fontFamily="@font/inter_regular"
+                    android:paddingStart="16dp" android:paddingEnd="16dp"
+                    android:gravity="center" android:layout_marginEnd="8dp"
+                    android:clickable="true" android:focusable="true"/>
+
+                <TextView android:id="@+id/filterApartment"
+                    android:layout_width="wrap_content" android:layout_height="36dp"
+                    android:background="@drawable/bg_chip_unselected"
+                    android:text="Apartment" android:textColor="@color/text_secondary"
+                    android:textSize="13sp" android:fontFamily="@font/inter_regular"
+                    android:paddingStart="16dp" android:paddingEnd="16dp"
+                    android:gravity="center" android:layout_marginEnd="8dp"
+                    android:clickable="true" android:focusable="true"/>
+
+                <TextView android:id="@+id/filterHouse2"
+                    android:layout_width="wrap_content" android:layout_height="36dp"
+                    android:background="@drawable/bg_chip_unselected"
+                    android:text="Studio" android:textColor="@color/text_secondary"
+                    android:textSize="13sp" android:fontFamily="@font/inter_regular"
+                    android:paddingStart="16dp" android:paddingEnd="16dp"
+                    android:gravity="center" android:clickable="true" android:focusable="true"/>
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <!-- Nearby Properties Grid RecyclerView -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvNearby"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="16dp"
+            android:nestedScrollingEnabled="false"
+            app:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
+            app:spanCount="2"
+            app:layout_constraintTop_toBottomOf="@id/filterScroll"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tell us what you are looking for"
+        android:textColor="@color/text_primary"
+        android:textSize="22sp"
+        android:fontFamily="@font/inter_bold"
+        android:layout_marginTop="32dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select all that apply to help us match you with the best units."
+        android:textColor="@color/text_secondary"
+        android:textSize="14sp"
+        android:fontFamily="@font/inter_regular"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="24dp"/>
+
+    <CheckBox
+        android:id="@+id/cbNearCollege"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Near the college"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="12dp"
+        android:fontFamily="@font/inter_regular"/>
+
+    <CheckBox
+        android:id="@+id/cbStudyWell"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Quiet area (Good for studying)"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="12dp"
+        android:fontFamily="@font/inter_regular"/>
+
+    <CheckBox
+        android:id="@+id/cbInTown"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="In the middle of the town"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="12dp"
+        android:fontFamily="@font/inter_regular"/>
+
+    <CheckBox
+        android:id="@+id/cbCheap"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Affordable / Cheap"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="12dp"
+        android:fontFamily="@font/inter_regular"/>
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <Button
+        android:id="@+id/btnSubmit"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="Save Preferences"
+        android:background="@drawable/bg_btn_primary"
+        android:textColor="@color/white"
+        android:textSize="15sp"
+        android:fontFamily="@font/inter_bold"/>
+
+    <Button
+        android:id="@+id/btnSkip"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="Skip for now"
+        android:background="@android:color/transparent"
+        android:textColor="@color/primary_green"
+        android:textSize="15sp"
+        android:fontFamily="@font/inter_semibold"/>
+
+</LinearLayout>

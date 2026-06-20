@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FAFAFA">
+
+    <!-- Header -->
+    <FrameLayout android:layout_width="match_parent" android:layout_height="60dp" android:background="@color/white" android:elevation="2dp">
+        <ImageButton android:id="@+id/btnBack"
+            android:layout_width="48dp" android:layout_height="48dp"
+            android:layout_gravity="center_vertical|start" android:layout_marginStart="8dp"
+            android:background="?selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_arrow_back" android:padding="12dp" />
+        <TextView android:id="@+id/tvTitle"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="Add Property" android:textColor="@color/text_primary"
+            android:textSize="18sp" android:fontFamily="@font/inter_semibold" />
+        <ImageButton android:id="@+id/btnDelete"
+            android:layout_width="48dp" android:layout_height="48dp"
+            android:layout_gravity="center_vertical|end" android:layout_marginEnd="8dp"
+            android:background="?selectableItemBackgroundBorderless"
+            android:src="@android:drawable/ic_menu_delete" android:padding="12dp"
+            android:visibility="gone"
+            app:tint="@android:color/holo_red_dark" />
+    </FrameLayout>
+
+    <ViewFlipper android:id="@+id/viewFlipper"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <!-- Step 1: Basic Info -->
+        <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+                
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Property Type" android:textStyle="bold" />
+                <RadioGroup android:id="@+id/typeGroup" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="8dp">
+                    <RadioButton android:id="@+id/radioApartment" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Apartment" android:checked="true" android:layout_marginEnd="16dp" />
+                    <RadioButton android:id="@+id/radioHouse" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="House" />
+                </RadioGroup>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Area" android:textStyle="bold" android:layout_marginTop="16dp" />
+                <EditText android:id="@+id/etArea" android:layout_width="match_parent" android:layout_height="50dp" android:background="@drawable/bg_input_filled" android:paddingHorizontal="16dp" android:layout_marginTop="8dp" />
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Street" android:textStyle="bold" android:layout_marginTop="16dp" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="8dp">
+                    <EditText android:id="@+id/etStreet" android:layout_width="0dp" android:layout_height="50dp" android:layout_weight="1" android:background="@drawable/bg_input_filled" android:paddingHorizontal="16dp" />
+                    <ImageView android:id="@+id/btnOpenMap" android:layout_width="50dp" android:layout_height="50dp" android:src="@drawable/ic_location" android:padding="12dp" android:background="@drawable/bg_input_filled" android:layout_marginStart="8dp" />
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="16dp">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginEnd="8dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Building No" android:textStyle="bold" />
+                        <EditText android:id="@+id/etBuilding" android:layout_width="match_parent" android:layout_height="50dp" android:background="@drawable/bg_input_filled" android:paddingHorizontal="16dp" android:layout_marginTop="8dp" android:inputType="number" android:text="1" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="8dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Floor" android:textStyle="bold" />
+                        <EditText android:id="@+id/etFloor" android:layout_width="match_parent" android:layout_height="50dp" android:background="@drawable/bg_input_filled" android:paddingHorizontal="16dp" android:layout_marginTop="8dp" android:inputType="number" android:text="1" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="16dp">
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginEnd="8dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Rooms Count" android:textStyle="bold" />
+                        <EditText android:id="@+id/etRoomsCount" android:layout_width="match_parent" android:layout_height="50dp" android:background="@drawable/bg_input_filled" android:paddingHorizontal="16dp" android:layout_marginTop="8dp" android:inputType="number" android:text="1" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="8dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Bathrooms" android:textStyle="bold" />
+                        <EditText android:id="@+id/etBathrooms" android:layout_width="match_parent" android:layout_height="50dp" android:background="@drawable/bg_input_filled" android:paddingHorizontal="16dp" android:layout_marginTop="8dp" android:inputType="number" android:text="1" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Allowed Gender" android:textStyle="bold" android:layout_marginTop="16dp" />
+                <RadioGroup android:id="@+id/genderGroup" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="8dp">
+                    <RadioButton android:id="@+id/radioMale" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Male" android:checked="true" android:layout_marginEnd="16dp" />
+                    <RadioButton android:id="@+id/radioFemale" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Female" />
+                </RadioGroup>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Price per Month (Unit Total)" android:textStyle="bold" android:layout_marginTop="16dp" />
+                <EditText android:id="@+id/etPrice" android:layout_width="match_parent" android:layout_height="50dp" android:background="@drawable/bg_input_filled" android:paddingHorizontal="16dp" android:layout_marginTop="8dp" android:inputType="numberDecimal" />
+                <TextView android:id="@+id/tvFeeCalculation" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Fee (28%): 0 EGP | Net: 0 EGP" android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginTop="4dp" android:layout_marginStart="4dp" />
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Description" android:textStyle="bold" android:layout_marginTop="16dp" />
+                <EditText android:id="@+id/etDescription" android:layout_width="match_parent" android:layout_height="100dp" android:background="@drawable/bg_input_filled" android:padding="16dp" android:layout_marginTop="8dp" android:gravity="top|start" android:inputType="textMultiLine" />
+
+            </LinearLayout>
+        </ScrollView>
+
+        <!-- Step 2: Rooms Config -->
+        <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Configure Rooms" android:textSize="18sp" android:textStyle="bold" android:layout_marginBottom="16dp" />
+                <LinearLayout android:id="@+id/roomsContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+            </LinearLayout>
+        </ScrollView>
+
+        <!-- Step 3: Utilities -->
+        <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Select Utilities" android:textSize="18sp" android:textStyle="bold" android:layout_marginBottom="16dp" />
+                <LinearLayout android:id="@+id/utilitiesContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+            </LinearLayout>
+        </ScrollView>
+
+        <!-- Step 4: Photos -->
+        <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Upload Photos" android:textSize="18sp" android:textStyle="bold" android:layout_marginBottom="16dp" />
+                <androidx.cardview.widget.CardView android:id="@+id/imagePicker"
+                    android:layout_width="match_parent" android:layout_height="200dp"
+                    app:cardCornerRadius="16dp" app:cardElevation="2dp" app:cardBackgroundColor="#F0F0F0">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center">
+                        <ImageView android:id="@+id/ivSelectedThumbnail" android:layout_width="72dp" android:layout_height="72dp" android:layout_marginBottom="10dp" android:background="@drawable/placeholder_property" android:scaleType="centerCrop" />
+                        <TextView android:id="@+id/tvPhotoHint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tap to add photos" android:textColor="@color/text_secondary" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+                <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvSelectedImages" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" />
+            </LinearLayout>
+        </ScrollView>
+
+    </ViewFlipper>
+
+    <!-- Bottom Nav -->
+    <FrameLayout android:layout_width="match_parent" android:layout_height="80dp" android:background="@color/white" android:elevation="8dp">
+        <Button android:id="@+id/btnNext"
+            android:layout_width="match_parent" android:layout_height="50dp"
+            android:layout_gravity="center" android:layout_marginHorizontal="24dp"
+            android:background="@drawable/bg_btn_primary"
+            android:text="Continue" android:textColor="@color/white" android:fontFamily="@font/inter_semibold" />
+    </FrameLayout>
+
+</LinearLayout>

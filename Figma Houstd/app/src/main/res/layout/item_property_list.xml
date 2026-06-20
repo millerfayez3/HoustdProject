@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="16dp"
+    android:layout_marginEnd="16dp"
+    android:layout_marginBottom="12dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="2dp"
+    app:cardBackgroundColor="@color/white">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp">
+
+        <!-- Property Image -->
+        <ImageView
+            android:id="@+id/ivPropertyImage"
+            android:layout_width="80dp"
+            android:layout_height="76dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/placeholder_property"
+            android:contentDescription="@string/cd_property_image"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintVertical_bias="0.0"/>
+
+        <!-- Type badge -->
+        <TextView
+            android:id="@+id/tvTypeBadge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_property_badge"
+            android:text="Apartment"
+            android:textColor="@color/white"
+            android:textSize="9sp"
+            android:fontFamily="@font/inter_semibold"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp"
+            android:paddingTop="2dp"
+            android:paddingBottom="2dp"
+            app:layout_constraintBottom_toBottomOf="@id/ivPropertyImage"
+            app:layout_constraintStart_toStartOf="@id/ivPropertyImage"
+            android:layout_marginStart="4dp"
+            android:layout_marginBottom="4dp"/>
+
+        <!-- Name -->
+        <TextView
+            android:id="@+id/tvPropertyName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:text="Hotel Tower"
+            android:textColor="@color/text_primary"
+            android:textSize="14sp"
+            android:fontFamily="@font/inter_bold"
+            android:textStyle="bold"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toEndOf="@id/ivPropertyImage"
+            app:layout_constraintEnd_toStartOf="@id/btnArrow"/>
+
+        <!-- Rating -->
+        <LinearLayout
+            android:id="@+id/ratingRow"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="4dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            app:layout_constraintTop_toBottomOf="@id/tvPropertyName"
+            app:layout_constraintStart_toEndOf="@id/ivPropertyImage"
+            app:layout_constraintEnd_toStartOf="@id/btnArrow">
+
+            <ImageView android:layout_width="12dp" android:layout_height="12dp"
+                android:src="@drawable/ic_star" android:contentDescription="Rating"/>
+            <TextView android:id="@+id/tvRating" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:layout_marginStart="2dp"
+                android:text="4.9" android:textColor="@color/text_secondary"
+                android:textSize="12sp" android:fontFamily="@font/inter_regular"/>
+        </LinearLayout>
+
+        <!-- Location -->
+        <LinearLayout
+            android:id="@+id/locationRow"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="2dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            app:layout_constraintTop_toBottomOf="@id/ratingRow"
+            app:layout_constraintStart_toEndOf="@id/ivPropertyImage"
+            app:layout_constraintEnd_toStartOf="@id/btnArrow">
+
+            <ImageView android:layout_width="10dp" android:layout_height="10dp"
+                android:src="@drawable/ic_location" android:contentDescription="Location"/>
+            <TextView android:id="@+id/tvLocation" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:layout_marginStart="2dp"
+                android:text="Minya" android:textColor="@color/text_secondary"
+                android:textSize="12sp" android:fontFamily="@font/inter_regular"/>
+        </LinearLayout>
+
+        <!-- Requester (visible in requests mode) -->
+        <LinearLayout
+            android:id="@+id/requesterRow"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="2dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:visibility="gone"
+            app:layout_constraintTop_toBottomOf="@id/locationRow"
+            app:layout_constraintStart_toEndOf="@id/ivPropertyImage"
+            app:layout_constraintEnd_toStartOf="@id/btnArrow">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Requester " android:textColor="@color/text_secondary"
+                android:textSize="11sp" android:fontFamily="@font/inter_regular"/>
+            <TextView android:id="@+id/tvRequester" android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ali Ahmed" android:textColor="@color/text_primary"
+                android:textSize="11sp" android:fontFamily="@font/inter_semibold"/>
+        </LinearLayout>
+
+        <!-- Price -->
+        <TextView
+            android:id="@+id/tvPrice"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="4dp"
+            android:text="EGP 290/month"
+            android:textColor="@color/text_primary"
+            android:textSize="13sp"
+            android:fontFamily="@font/inter_bold"
+            android:textStyle="bold"
+            app:layout_constraintTop_toBottomOf="@id/requesterRow"
+            app:layout_constraintStart_toEndOf="@id/ivPropertyImage"
+            app:layout_constraintEnd_toStartOf="@id/btnArrow"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintVertical_bias="0.0"/>
+
+        <!-- Arrow button -->
+        <ImageButton
+            android:id="@+id/btnArrow"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="@drawable/bg_circle_white"
+            android:src="@drawable/ic_arrow_right"
+            android:padding="8dp"
+            android:contentDescription="View details"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+        <!-- Rejected Badge -->
+        <TextView
+            android:id="@+id/tvRejectedBadge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="REJECTED"
+            android:textColor="#FFFFFF"
+            android:textSize="10sp"
+            android:fontFamily="@font/inter_bold"
+            android:background="#E53935"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>

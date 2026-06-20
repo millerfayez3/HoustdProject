@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Header -->
+        <View android:id="@+id/headerBg"
+            android:layout_width="0dp" android:layout_height="180dp"
+            android:background="@drawable/ic_header_illustration"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Greeting -->
+        <TextView android:id="@+id/tvGreetingHey"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="48dp" android:layout_marginStart="24dp"
+            android:text="Hey, " android:textColor="@color/text_primary"
+            android:textSize="22sp" android:fontFamily="@font/inter_regular"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <TextView android:id="@+id/tvGreetingName"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Jonathan!" android:textColor="@color/text_primary"
+            android:textSize="22sp" android:fontFamily="@font/inter_bold"
+            app:layout_constraintTop_toTopOf="@id/tvGreetingHey"
+            app:layout_constraintBottom_toBottomOf="@id/tvGreetingHey"
+            app:layout_constraintStart_toEndOf="@id/tvGreetingHey" />
+
+
+
+        <!-- Avatar Large (profile centered) -->
+        <FrameLayout android:id="@+id/bigAvatarFrame"
+            android:layout_width="80dp" android:layout_height="80dp"
+            android:layout_marginTop="-40dp"
+            app:layout_constraintTop_toBottomOf="@id/headerBg"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <ImageView android:id="@+id/ivBigAvatar"
+                android:layout_width="80dp" android:layout_height="80dp"
+                android:background="@drawable/placeholder_avatar"
+                android:scaleType="centerCrop"
+                android:contentDescription="Profile" />
+
+            <ImageButton android:id="@+id/btnEditAvatar"
+                android:layout_width="28dp" android:layout_height="28dp"
+                android:layout_gravity="bottom|end"
+                android:background="@drawable/bg_circle_green"
+                android:src="@drawable/ic_edit"
+                android:padding="6dp"
+                android:contentDescription="Edit" />
+        </FrameLayout>
+
+        <!-- Name -->
+        <TextView android:id="@+id/tvUserName"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Jonathan Miller"
+            android:textColor="@color/text_primary" android:textSize="18sp"
+            android:fontFamily="@font/inter_bold"
+            app:layout_constraintTop_toBottomOf="@id/bigAvatarFrame"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <TextView android:id="@+id/tvUserEmail"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="jonathan@email.com"
+            android:textColor="@color/text_secondary" android:textSize="13sp"
+            android:fontFamily="@font/inter_regular"
+            app:layout_constraintTop_toBottomOf="@id/tvUserName"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Stats row (Listings, Reviews) -->
+        <LinearLayout android:id="@+id/statsRow"
+            android:layout_width="0dp" android:layout_height="80dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginStart="24dp" android:layout_marginEnd="24dp"
+            android:background="@drawable/bg_card"
+            android:orientation="horizontal" android:weightSum="2"
+            app:layout_constraintTop_toBottomOf="@id/tvUserEmail"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <LinearLayout android:id="@+id/btnBookings"
+                android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:gravity="center"
+                android:clickable="true" android:focusable="true"
+                android:background="?attr/selectableItemBackground"
+                android:orientation="vertical">
+                <TextView android:id="@+id/tvListingCount"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="3" android:textColor="@color/text_primary"
+                    android:textSize="20sp" android:fontFamily="@font/inter_bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Bookings" android:textColor="@color/text_secondary"
+                    android:textSize="12sp" android:fontFamily="@font/inter_regular" />
+            </LinearLayout>
+
+            <View android:layout_width="1dp" android:layout_height="40dp"
+                android:layout_gravity="center_vertical" android:background="@color/divider_color" />
+
+            <LinearLayout android:id="@+id/btnReviews"
+                android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:gravity="center"
+                android:clickable="true" android:focusable="true"
+                android:background="?attr/selectableItemBackground"
+                android:orientation="vertical">
+                <TextView android:id="@+id/tvReviewCount"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="8" android:textColor="@color/text_primary"
+                    android:textSize="20sp" android:fontFamily="@font/inter_bold" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Reviews" android:textColor="@color/text_secondary"
+                    android:textSize="12sp" android:fontFamily="@font/inter_regular" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Menu Options Card -->
+        <androidx.cardview.widget.CardView android:id="@+id/menuCard"
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginStart="16dp" android:layout_marginEnd="16dp"
+            app:cardCornerRadius="16dp" app:cardElevation="2dp"
+            app:cardBackgroundColor="@color/card_bg"
+            app:layout_constraintTop_toBottomOf="@id/statsRow"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <LinearLayout android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="4dp">
+
+                <!-- Edit Profile -->
+                <LinearLayout android:id="@+id/rowEditProfile"
+                    android:layout_width="match_parent" android:layout_height="56dp"
+                    android:gravity="center_vertical" android:orientation="horizontal"
+                    android:paddingStart="16dp" android:paddingEnd="16dp"
+                    android:clickable="true" android:focusable="true"
+                    android:background="?attr/selectableItemBackground">
+                    <ImageView android:layout_width="22dp" android:layout_height="22dp"
+                        android:src="@drawable/ic_edit" android:contentDescription="Edit Profile"/>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:layout_marginStart="14dp"
+                        android:text="Edit Profile"
+                        android:textColor="@color/text_primary" android:textSize="14sp"
+                        android:fontFamily="@font/inter_regular" />
+                    <ImageView android:layout_width="18dp" android:layout_height="18dp"
+                        android:src="@drawable/ic_arrow_right" android:contentDescription=">"/>
+                </LinearLayout>
+
+                <View android:layout_width="match_parent" android:layout_height="1dp"
+                    android:background="@color/divider_color" android:layout_marginStart="52dp" />
+
+                <!-- Change Password -->
+                <LinearLayout android:id="@+id/rowChangePassword"
+                    android:layout_width="match_parent" android:layout_height="56dp"
+                    android:gravity="center_vertical" android:orientation="horizontal"
+                    android:paddingStart="16dp" android:paddingEnd="16dp"
+                    android:clickable="true" android:focusable="true"
+                    android:background="?attr/selectableItemBackground">
+                    <ImageView android:layout_width="22dp" android:layout_height="22dp"
+                        android:src="@drawable/ic_lock" android:contentDescription="Password"/>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:layout_marginStart="14dp"
+                        android:text="Change Password"
+                        android:textColor="@color/text_primary" android:textSize="14sp"
+                        android:fontFamily="@font/inter_regular" />
+                    <ImageView android:layout_width="18dp" android:layout_height="18dp"
+                        android:src="@drawable/ic_arrow_right" android:contentDescription=">"/>
+                </LinearLayout>
+
+                <View android:layout_width="match_parent" android:layout_height="1dp"
+                    android:background="@color/divider_color" android:layout_marginStart="52dp" />
+
+                <!-- Notifications -->
+                <LinearLayout android:id="@+id/rowNotifications"
+                    android:layout_width="match_parent" android:layout_height="56dp"
+                    android:gravity="center_vertical" android:orientation="horizontal"
+                    android:paddingStart="16dp" android:paddingEnd="16dp"
+                    android:clickable="true" android:focusable="true"
+                    android:background="?attr/selectableItemBackground">
+                    <ImageView android:layout_width="22dp" android:layout_height="22dp"
+                        android:src="@drawable/ic_notification" android:contentDescription="Notifs"/>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:layout_marginStart="14dp"
+                        android:text="Notifications"
+                        android:textColor="@color/text_primary" android:textSize="14sp"
+                        android:fontFamily="@font/inter_regular" />
+                    <ImageView android:layout_width="18dp" android:layout_height="18dp"
+                        android:src="@drawable/ic_arrow_right" android:contentDescription=">"/>
+                </LinearLayout>
+
+                <View android:layout_width="match_parent" android:layout_height="1dp"
+                    android:background="@color/divider_color" android:layout_marginStart="52dp" />
+
+                <!-- Dark Mode -->
+                <LinearLayout android:id="@+id/rowDarkMode"
+                    android:layout_width="match_parent" android:layout_height="56dp"
+                    android:gravity="center_vertical" android:orientation="horizontal"
+                    android:paddingStart="16dp" android:paddingEnd="16dp"
+                    android:clickable="true" android:focusable="true"
+                    android:background="?attr/selectableItemBackground">
+                    <ImageView android:layout_width="22dp" android:layout_height="22dp"
+                        android:src="@drawable/ic_moon" android:contentDescription="Dark Mode"/>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:layout_marginStart="14dp"
+                        android:text="Dark Mode"
+                        android:textColor="@color/text_primary" android:textSize="14sp"
+                        android:fontFamily="@font/inter_regular" />
+                    <com.google.android.material.switchmaterial.SwitchMaterial
+                        android:id="@+id/switchDarkMode"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+
+                <View android:layout_width="match_parent" android:layout_height="1dp"
+                    android:background="@color/divider_color" android:layout_marginStart="52dp" />
+
+                <!-- Transaction History -->
+                <LinearLayout android:id="@+id/rowTransactions"
+                    android:layout_width="match_parent" android:layout_height="56dp"
+                    android:gravity="center_vertical" android:orientation="horizontal"
+                    android:paddingStart="16dp" android:paddingEnd="16dp"
+                    android:clickable="true" android:focusable="true"
+                    android:background="?attr/selectableItemBackground">
+                    <ImageView android:layout_width="22dp" android:layout_height="22dp"
+                        android:src="@drawable/ic_payment" android:contentDescription="Transactions"/>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:layout_marginStart="14dp"
+                        android:text="Transaction History"
+                        android:textColor="@color/text_primary" android:textSize="14sp"
+                        android:fontFamily="@font/inter_regular" />
+                    <ImageView android:layout_width="18dp" android:layout_height="18dp"
+                        android:src="@drawable/ic_arrow_right" android:contentDescription=">"/>
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Logout -->
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="24dp"
+            android:layout_marginBottom="32dp"
+            android:background="@drawable/bg_btn_outlined"
+            android:fontFamily="@font/inter_semibold"
+            android:stateListAnimator="@null"
+            android:text="Logout"
+            android:textColor="@color/white"
+            android:textSize="15sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/menuCard" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

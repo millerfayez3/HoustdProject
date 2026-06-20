@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+
+    <!-- Page padding -->
+    <dimen name="page_padding">24dp</dimen>
+
+    <!-- Corners -->
+    <dimen name="corner_sm">8dp</dimen>
+    <dimen name="corner_md">12dp</dimen>
+    <dimen name="corner_lg">16dp</dimen>
+    <dimen name="corner_xl">24dp</dimen>
+    <dimen name="corner_pill">100dp</dimen>
+
+    <!-- Buttons -->
+    <dimen name="btn_height">52dp</dimen>
+    <dimen name="btn_social_height">52dp</dimen>
+
+    <!-- Input fields -->
+    <dimen name="input_height">52dp</dimen>
+
+    <!-- Nav bar -->
+    <dimen name="nav_height">64dp</dimen>
+
+    <!-- Cards -->
+    <dimen name="property_card_width">160dp</dimen>
+    <dimen name="property_card_height">180dp</dimen>
+
+    <!-- Icons -->
+    <dimen name="icon_sm">18dp</dimen>
+    <dimen name="icon_md">24dp</dimen>
+    <dimen name="icon_lg">32dp</dimen>
+
+    <!-- Text -->
+    <dimen name="text_xs">11sp</dimen>
+    <dimen name="text_sm">12sp</dimen>
+    <dimen name="text_body">14sp</dimen>
+    <dimen name="text_md">15sp</dimen>
+    <dimen name="text_lg">18sp</dimen>
+    <dimen name="text_xl">22sp</dimen>
+    <dimen name="text_xxl">26sp</dimen>
+</resources>

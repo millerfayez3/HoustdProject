@@ -1,0 +1,669 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.houstd.app"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:5:5-66
+11-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:5:22-64
+12    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+12-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:6:5-76
+12-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:6:22-74
+13    <uses-permission android:name="android.permission.VIBRATE" />
+13-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:7:5-65
+13-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:7:22-63
+14    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+14-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:8:5-79
+14-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:8:22-76
+15    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+15-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:9:5-81
+15-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:9:22-78
+16
+17    <queries>
+17-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:7:5-13:15
+18        <intent>
+18-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:8:9-12:18
+19            <action android:name="android.intent.action.CREATE_DOCUMENT" />
+19-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:9:13-76
+19-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:9:21-73
+20
+21            <data android:mimeType="*/*" />
+21-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:11:13-44
+21-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:11:19-41
+22        </intent>
+23    </queries>
+24
+25    <uses-permission
+25-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:15:5-17:38
+26        android:name="android.permission.WAKE_LOCK"
+26-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:16:9-52
+27        android:maxSdkVersion="25" />
+27-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:17:9-35
+28    <uses-permission android:name="android.permission.USE_BIOMETRIC" /> <!-- suppress DeprecatedClassUsageInspection -->
+28-->[androidx.biometric:biometric:1.1.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\4ef0423fab5802ecbc83ae3d2fb79271\transformed\biometric-1.1.0\AndroidManifest.xml:24:5-72
+28-->[androidx.biometric:biometric:1.1.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\4ef0423fab5802ecbc83ae3d2fb79271\transformed\biometric-1.1.0\AndroidManifest.xml:24:22-69
+29    <uses-permission android:name="android.permission.USE_FINGERPRINT" />
+29-->[androidx.biometric:biometric:1.1.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\4ef0423fab5802ecbc83ae3d2fb79271\transformed\biometric-1.1.0\AndroidManifest.xml:27:5-74
+29-->[androidx.biometric:biometric:1.1.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\4ef0423fab5802ecbc83ae3d2fb79271\transformed\biometric-1.1.0\AndroidManifest.xml:27:22-71
+30    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+30-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:24:5-79
+30-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:24:22-76
+31    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+31-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:25:5-81
+31-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:25:22-78
+32    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+32-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:26:5-77
+32-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:26:22-74
+33
+34    <permission
+34-->[androidx.core:core:1.12.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\db3f6b8020888a7f113f2982cc217484\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+35        android:name="com.houstd.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+35-->[androidx.core:core:1.12.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\db3f6b8020888a7f113f2982cc217484\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+36        android:protectionLevel="signature" />
+36-->[androidx.core:core:1.12.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\db3f6b8020888a7f113f2982cc217484\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+37
+38    <uses-permission android:name="com.houstd.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+38-->[androidx.core:core:1.12.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\db3f6b8020888a7f113f2982cc217484\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+38-->[androidx.core:core:1.12.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\db3f6b8020888a7f113f2982cc217484\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+39
+40    <supports-screens
+40-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\37f244ada4b28fb0936e070d78781149\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:9:5-12:40
+41        android:anyDensity="true"
+41-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\37f244ada4b28fb0936e070d78781149\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:10:9-34
+42        android:largeScreens="true"
+42-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\37f244ada4b28fb0936e070d78781149\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:11:9-36
+43        android:normalScreens="true" />
+43-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\37f244ada4b28fb0936e070d78781149\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:12:9-37
+44
+45    <uses-feature
+45-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\37f244ada4b28fb0936e070d78781149\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:14:5-16:36
+46        android:name="android.hardware.location.network"
+46-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\37f244ada4b28fb0936e070d78781149\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:15:9-57
+47        android:required="false" />
+47-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\37f244ada4b28fb0936e070d78781149\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:16:9-33
+48    <uses-feature
+48-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\37f244ada4b28fb0936e070d78781149\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:17:5-19:36
+49        android:name="android.hardware.location.gps"
+49-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\37f244ada4b28fb0936e070d78781149\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:18:9-53
+50        android:required="false" />
+50-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\37f244ada4b28fb0936e070d78781149\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:19:9-33
+51    <uses-feature
+51-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\37f244ada4b28fb0936e070d78781149\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:20:5-22:36
+52        android:name="android.hardware.telephony"
+52-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\37f244ada4b28fb0936e070d78781149\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:21:9-50
+53        android:required="false" />
+53-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\37f244ada4b28fb0936e070d78781149\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:22:9-33
+54    <uses-feature
+54-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\37f244ada4b28fb0936e070d78781149\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:23:5-25:36
+55        android:name="android.hardware.wifi"
+55-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\37f244ada4b28fb0936e070d78781149\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:24:9-45
+56        android:required="false" />
+56-->[org.osmdroid:osmdroid-android:6.1.18] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\37f244ada4b28fb0936e070d78781149\transformed\osmdroid-android-6.1.18\AndroidManifest.xml:25:9-33
+57
+58    <application
+58-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:11:5-102:19
+59        android:name="com.houstd.app.HoustdApp"
+59-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:12:9-34
+60        android:allowBackup="true"
+60-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:14:9-35
+61        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+61-->[androidx.core:core:1.12.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\db3f6b8020888a7f113f2982cc217484\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+62        android:debuggable="true"
+63        android:extractNativeLibs="false"
+64        android:icon="@mipmap/ic_launcher"
+64-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:15:9-43
+65        android:label="@string/app_name"
+65-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:16:9-41
+66        android:roundIcon="@mipmap/ic_launcher_round"
+66-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:17:9-54
+67        android:supportsRtl="true"
+67-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:18:9-35
+68        android:testOnly="true"
+69        android:theme="@style/Theme.Houstd"
+69-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:19:9-44
+70        android:usesCleartextTraffic="true" >
+70-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:13:9-44
+71
+72        <!-- ENTRY POINT -->
+73        <activity
+73-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:22:9-30:20
+74            android:name="com.houstd.app.ui.auth.SplashActivity"
+74-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:23:13-51
+75            android:exported="true"
+75-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:24:13-36
+76            android:screenOrientation="portrait" >
+76-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:25:13-49
+77            <intent-filter>
+77-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:26:13-29:29
+78                <action android:name="android.intent.action.MAIN" />
+78-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:27:17-69
+78-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:27:25-66
+79
+80                <category android:name="android.intent.category.LAUNCHER" />
+80-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:28:17-77
+80-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:28:27-74
+81            </intent-filter>
+82        </activity>
+83
+84        <!-- Auth Flow -->
+85        <activity
+85-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:33:9-34:51
+86            android:name="com.houstd.app.ui.auth.OnboardingActivity"
+86-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:33:19-61
+87            android:screenOrientation="portrait" />
+87-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:34:13-49
+88        <activity
+88-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:35:9-36:51
+89            android:name="com.houstd.app.ui.auth.SignInActivity"
+89-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:35:19-57
+90            android:screenOrientation="portrait" />
+90-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:36:13-49
+91        <activity
+91-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:37:9-38:51
+92            android:name="com.houstd.app.ui.auth.ResetPasswordActivity"
+92-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:37:19-64
+93            android:screenOrientation="portrait" />
+93-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:38:13-49
+94        <activity
+94-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:39:9-40:51
+95            android:name="com.houstd.app.ui.auth.RegisterActivity"
+95-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:39:19-59
+96            android:screenOrientation="portrait" />
+96-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:40:13-49
+97        <activity
+97-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:41:9-42:51
+98            android:name="com.houstd.app.ui.auth.OtpActivity"
+98-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:41:19-54
+99            android:screenOrientation="portrait" />
+99-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:42:13-49
+100        <activity
+100-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:43:9-44:51
+101            android:name="com.houstd.app.ui.auth.PreferencesFormActivity"
+101-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:43:19-66
+102            android:screenOrientation="portrait" />
+102-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:44:13-49
+103        <activity
+103-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:45:9-46:51
+104            android:name="com.houstd.app.ui.auth.NewPasswordActivity"
+104-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:45:19-62
+105            android:screenOrientation="portrait" />
+105-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:46:13-49
+106
+107        <!-- Student Flow -->
+108        <activity
+108-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:49:9-50:51
+109            android:name="com.houstd.app.ui.student.StudentHomeActivity"
+109-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:49:19-65
+110            android:screenOrientation="portrait" />
+110-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:50:13-49
+111        <activity
+111-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:51:9-52:51
+112            android:name="com.houstd.app.ui.student.PropertyDetailActivity"
+112-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:51:19-68
+113            android:screenOrientation="portrait" />
+113-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:52:13-49
+114        <activity
+114-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:53:9-54:51
+115            android:name="com.houstd.app.ui.student.PaymentActivity"
+115-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:53:19-61
+116            android:screenOrientation="portrait" />
+116-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:54:13-49
+117        <activity
+117-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:55:9-56:51
+118            android:name="com.houstd.app.ui.student.PaymentProofActivity"
+118-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:55:19-66
+119            android:screenOrientation="portrait" />
+119-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:56:13-49
+120        <activity
+120-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:57:9-58:51
+121            android:name="com.houstd.app.ui.student.booking.AgreementActivity"
+121-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:57:19-71
+122            android:screenOrientation="portrait" />
+122-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:58:13-49
+123        <activity
+123-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:59:9-60:51
+124            android:name="com.houstd.app.ui.student.booking.SignatureActivity"
+124-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:59:19-71
+125            android:screenOrientation="portrait" />
+125-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:60:13-49
+126        <activity
+126-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:61:9-62:51
+127            android:name="com.houstd.app.ui.student.booking.IDUploadActivity"
+127-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:61:19-70
+128            android:screenOrientation="portrait" />
+128-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:62:13-49
+129        <activity
+129-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:63:9-64:51
+130            android:name="com.houstd.app.ui.student.SearchActivity"
+130-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:63:19-60
+131            android:screenOrientation="portrait" />
+131-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:64:13-49
+132        <activity
+132-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:65:9-66:51
+133            android:name="com.houstd.app.ui.student.booking.ContractViewActivity"
+133-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:65:19-74
+134            android:screenOrientation="portrait" />
+134-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:66:13-49
+135        <activity
+135-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:67:9-68:51
+136            android:name="com.houstd.app.ui.student.TransactionHistoryActivity"
+136-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:67:19-72
+137            android:screenOrientation="portrait" />
+137-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:68:13-49
+138        <activity android:name="com.houstd.app.ui.admin.AdminUserDetailsActivity" />
+138-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:70:9-71
+138-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:70:19-68
+139
+140        <!-- Owner Flow -->
+141        <activity
+141-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:73:9-74:51
+142            android:name="com.houstd.app.ui.owner.OwnerHomeActivity"
+142-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:73:19-61
+143            android:screenOrientation="portrait" />
+143-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:74:13-49
+144        <activity
+144-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:75:9-76:51
+145            android:name="com.houstd.app.ui.owner.RequestDetailActivity"
+145-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:75:19-65
+146            android:screenOrientation="portrait" />
+146-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:76:13-49
+147        <activity
+147-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:77:9-78:51
+148            android:name="com.houstd.app.ui.owner.AddPropertyActivity"
+148-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:77:19-63
+149            android:screenOrientation="portrait" />
+149-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:78:13-49
+150        <activity
+150-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:79:9-80:51
+151            android:name="com.houstd.app.ui.owner.AddPropertyWizardActivity"
+151-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:79:19-69
+152            android:screenOrientation="portrait" />
+152-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:80:13-49
+153        <activity
+153-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:81:9-82:51
+154            android:name="com.houstd.app.ui.chat.ChatHostActivity"
+154-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:81:19-59
+155            android:screenOrientation="portrait" />
+155-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:82:13-49
+156
+157        <!-- Admin Flow -->
+158        <activity
+158-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:85:9-86:51
+159            android:name="com.houstd.app.ui.admin.AdminDashboardActivity"
+159-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:85:19-66
+160            android:screenOrientation="portrait" />
+160-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:86:13-49
+161
+162        <!-- Common Screens -->
+163        <activity
+163-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:89:9-90:51
+164            android:name="com.houstd.app.ui.common.SuccessActivity"
+164-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:89:19-60
+165            android:screenOrientation="portrait" />
+165-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:90:13-49
+166        <activity
+166-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:91:9-92:51
+167            android:name="com.houstd.app.ui.common.EditProfileActivity"
+167-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:91:19-64
+168            android:screenOrientation="portrait" />
+168-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:92:13-49
+169        <activity
+169-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:93:9-94:51
+170            android:name="com.houstd.app.ui.common.ChangePasswordActivity"
+170-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:93:19-67
+171            android:screenOrientation="portrait" />
+171-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:94:13-49
+172        <activity
+172-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:95:9-96:51
+173            android:name="com.houstd.app.ui.common.NotificationsActivity"
+173-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:95:19-66
+174            android:screenOrientation="portrait" />
+174-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:96:13-49
+175        <activity
+175-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:98:9-99:51
+176            android:name="com.houstd.app.ui.map.MapSelectionActivity"
+176-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:98:19-62
+177            android:screenOrientation="portrait" />
+177-->C:\Users\Miller.DESKTOP-ER6737P\Desktop\Codex\Finail Project\Figma Houstd\app\src\main\AndroidManifest.xml:99:13-49
+178        <activity
+178-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:21:9-26:52
+179            android:name="com.chuckerteam.chucker.internal.ui.MainActivity"
+179-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:22:13-76
+180            android:label="@string/chucker_name"
+180-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:23:13-49
+181            android:launchMode="singleTask"
+181-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:24:13-44
+182            android:taskAffinity="com.chuckerteam.chucker.task"
+182-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:25:13-64
+183            android:theme="@style/Chucker.Theme" />
+183-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:26:13-49
+184        <activity
+184-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:27:9-30:52
+185            android:name="com.chuckerteam.chucker.internal.ui.transaction.TransactionActivity"
+185-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:28:13-95
+186            android:parentActivityName="com.chuckerteam.chucker.internal.ui.MainActivity"
+186-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:29:13-90
+187            android:theme="@style/Chucker.Theme" />
+187-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:30:13-49
+188
+189        <service
+189-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:32:9-35:72
+190            android:name="com.chuckerteam.chucker.internal.support.ClearDatabaseService"
+190-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:33:13-89
+191            android:exported="false"
+191-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:34:13-37
+192            android:permission="android.permission.BIND_JOB_SERVICE" />
+192-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:35:13-69
+193
+194        <receiver
+194-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:37:9-39:40
+195            android:name="com.chuckerteam.chucker.internal.support.ClearDatabaseJobIntentServiceReceiver"
+195-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:38:13-106
+196            android:exported="false" />
+196-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:39:13-37
+197
+198        <provider
+198-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:41:9-49:20
+199            android:name="com.chuckerteam.chucker.internal.support.ChuckerFileProvider"
+199-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:42:13-88
+200            android:authorities="com.houstd.app.com.chuckerteam.chucker.provider"
+200-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:43:13-84
+201            android:exported="false"
+201-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:44:13-37
+202            android:grantUriPermissions="true" >
+202-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:45:13-47
+203            <meta-data
+203-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:46:13-48:66
+204                android:name="android.support.FILE_PROVIDER_PATHS"
+204-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:47:17-67
+205                android:resource="@xml/chucker_provider_paths" />
+205-->[com.github.chuckerteam.chucker:library:4.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\658e2e664b6a725e1168ede603b8600e\transformed\library-4.0.0\AndroidManifest.xml:48:17-63
+206        </provider>
+207        <provider
+207-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\2ae845919254fd1c61ba530851d4711d\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+208            android:name="androidx.startup.InitializationProvider"
+208-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\2ae845919254fd1c61ba530851d4711d\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+209            android:authorities="com.houstd.app.androidx-startup"
+209-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\2ae845919254fd1c61ba530851d4711d\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+210            android:exported="false" >
+210-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\2ae845919254fd1c61ba530851d4711d\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+211            <meta-data
+211-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\2ae845919254fd1c61ba530851d4711d\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+212                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+212-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\2ae845919254fd1c61ba530851d4711d\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+213                android:value="androidx.startup" />
+213-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\2ae845919254fd1c61ba530851d4711d\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+214            <meta-data
+214-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:34:13-36:52
+215                android:name="androidx.work.WorkManagerInitializer"
+215-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:35:17-68
+216                android:value="androidx.startup" />
+216-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:36:17-49
+217            <meta-data
+217-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\c9ce0b67a1cd31c1dda71517af8d7473\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+218                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+218-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\c9ce0b67a1cd31c1dda71517af8d7473\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+219                android:value="androidx.startup" />
+219-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\c9ce0b67a1cd31c1dda71517af8d7473\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+220            <meta-data
+220-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+221                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+221-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+222                android:value="androidx.startup" />
+222-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+223        </provider>
+224
+225        <service
+225-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:39:9-45:35
+226            android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+226-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:40:13-88
+227            android:directBootAware="false"
+227-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:41:13-44
+228            android:enabled="@bool/enable_system_alarm_service_default"
+228-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:42:13-72
+229            android:exported="false" />
+229-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:43:13-37
+230        <service
+230-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:46:9-52:35
+231            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+231-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:47:13-84
+232            android:directBootAware="false"
+232-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:48:13-44
+233            android:enabled="@bool/enable_system_job_service_default"
+233-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:49:13-70
+234            android:exported="true"
+234-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:50:13-36
+235            android:permission="android.permission.BIND_JOB_SERVICE" />
+235-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:51:13-69
+236        <service
+236-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:53:9-59:35
+237            android:name="androidx.work.impl.foreground.SystemForegroundService"
+237-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:54:13-81
+238            android:directBootAware="false"
+238-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:55:13-44
+239            android:enabled="@bool/enable_system_foreground_service_default"
+239-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:56:13-77
+240            android:exported="false" />
+240-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:57:13-37
+241
+242        <receiver
+242-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:61:9-66:35
+243            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+243-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:62:13-88
+244            android:directBootAware="false"
+244-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:63:13-44
+245            android:enabled="true"
+245-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:64:13-35
+246            android:exported="false" />
+246-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:65:13-37
+247        <receiver
+247-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:67:9-77:20
+248            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+248-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:68:13-106
+249            android:directBootAware="false"
+249-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:69:13-44
+250            android:enabled="false"
+250-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:70:13-36
+251            android:exported="false" >
+251-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:71:13-37
+252            <intent-filter>
+252-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:73:13-76:29
+253                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+253-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:74:17-87
+253-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:74:25-84
+254                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+254-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:75:17-90
+254-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:75:25-87
+255            </intent-filter>
+256        </receiver>
+257        <receiver
+257-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:78:9-88:20
+258            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+258-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:79:13-104
+259            android:directBootAware="false"
+259-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:80:13-44
+260            android:enabled="false"
+260-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:81:13-36
+261            android:exported="false" >
+261-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:82:13-37
+262            <intent-filter>
+262-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:84:13-87:29
+263                <action android:name="android.intent.action.BATTERY_OKAY" />
+263-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:85:17-77
+263-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:85:25-74
+264                <action android:name="android.intent.action.BATTERY_LOW" />
+264-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:86:17-76
+264-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:86:25-73
+265            </intent-filter>
+266        </receiver>
+267        <receiver
+267-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:89:9-99:20
+268            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+268-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:90:13-104
+269            android:directBootAware="false"
+269-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:91:13-44
+270            android:enabled="false"
+270-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:92:13-36
+271            android:exported="false" >
+271-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:93:13-37
+272            <intent-filter>
+272-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:95:13-98:29
+273                <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+273-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:96:17-83
+273-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:96:25-80
+274                <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
+274-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:97:17-82
+274-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:97:25-79
+275            </intent-filter>
+276        </receiver>
+277        <receiver
+277-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:100:9-109:20
+278            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+278-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:101:13-103
+279            android:directBootAware="false"
+279-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:102:13-44
+280            android:enabled="false"
+280-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:103:13-36
+281            android:exported="false" >
+281-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:104:13-37
+282            <intent-filter>
+282-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:106:13-108:29
+283                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+283-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:107:17-79
+283-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:107:25-76
+284            </intent-filter>
+285        </receiver>
+286        <receiver
+286-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:110:9-121:20
+287            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+287-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:111:13-88
+288            android:directBootAware="false"
+288-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:112:13-44
+289            android:enabled="false"
+289-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:113:13-36
+290            android:exported="false" >
+290-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:114:13-37
+291            <intent-filter>
+291-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:116:13-120:29
+292                <action android:name="android.intent.action.BOOT_COMPLETED" />
+292-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:117:17-79
+292-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:117:25-76
+293                <action android:name="android.intent.action.TIME_SET" />
+293-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:118:17-73
+293-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:118:25-70
+294                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+294-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:119:17-81
+294-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:119:25-78
+295            </intent-filter>
+296        </receiver>
+297        <receiver
+297-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:122:9-131:20
+298            android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+298-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:123:13-99
+299            android:directBootAware="false"
+299-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:124:13-44
+300            android:enabled="@bool/enable_system_alarm_service_default"
+300-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:125:13-72
+301            android:exported="false" >
+301-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:126:13-37
+302            <intent-filter>
+302-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:128:13-130:29
+303                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+303-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:129:17-98
+303-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:129:25-95
+304            </intent-filter>
+305        </receiver>
+306        <receiver
+306-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:132:9-142:20
+307            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+307-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:133:13-78
+308            android:directBootAware="false"
+308-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:134:13-44
+309            android:enabled="true"
+309-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:135:13-35
+310            android:exported="true"
+310-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:136:13-36
+311            android:permission="android.permission.DUMP" >
+311-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:137:13-57
+312            <intent-filter>
+312-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:139:13-141:29
+313                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+313-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:140:17-88
+313-->[androidx.work:work-runtime:2.9.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\d3e330e839df31ec59c25e4ac67a6f88\transformed\work-runtime-2.9.0\AndroidManifest.xml:140:25-85
+314            </intent-filter>
+315        </receiver>
+316
+317        <uses-library
+317-->[androidx.window:window:1.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\20f68a6c67f1aeff3122ed90514d51c7\transformed\window-1.0.0\AndroidManifest.xml:25:9-27:40
+318            android:name="androidx.window.extensions"
+318-->[androidx.window:window:1.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\20f68a6c67f1aeff3122ed90514d51c7\transformed\window-1.0.0\AndroidManifest.xml:26:13-54
+319            android:required="false" />
+319-->[androidx.window:window:1.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\20f68a6c67f1aeff3122ed90514d51c7\transformed\window-1.0.0\AndroidManifest.xml:27:13-37
+320        <uses-library
+320-->[androidx.window:window:1.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\20f68a6c67f1aeff3122ed90514d51c7\transformed\window-1.0.0\AndroidManifest.xml:28:9-30:40
+321            android:name="androidx.window.sidecar"
+321-->[androidx.window:window:1.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\20f68a6c67f1aeff3122ed90514d51c7\transformed\window-1.0.0\AndroidManifest.xml:29:13-51
+322            android:required="false" />
+322-->[androidx.window:window:1.0.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\20f68a6c67f1aeff3122ed90514d51c7\transformed\window-1.0.0\AndroidManifest.xml:30:13-37
+323
+324        <service
+324-->[androidx.room:room-runtime:2.5.2] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\51524a1927becf29bfdfcf8308240e33\transformed\room-runtime-2.5.2\AndroidManifest.xml:24:9-28:63
+325            android:name="androidx.room.MultiInstanceInvalidationService"
+325-->[androidx.room:room-runtime:2.5.2] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\51524a1927becf29bfdfcf8308240e33\transformed\room-runtime-2.5.2\AndroidManifest.xml:25:13-74
+326            android:directBootAware="true"
+326-->[androidx.room:room-runtime:2.5.2] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\51524a1927becf29bfdfcf8308240e33\transformed\room-runtime-2.5.2\AndroidManifest.xml:26:13-43
+327            android:exported="false" />
+327-->[androidx.room:room-runtime:2.5.2] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\51524a1927becf29bfdfcf8308240e33\transformed\room-runtime-2.5.2\AndroidManifest.xml:27:13-37
+328
+329        <receiver
+329-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+330            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+330-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+331            android:directBootAware="false"
+331-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+332            android:enabled="true"
+332-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+333            android:exported="true"
+333-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+334            android:permission="android.permission.DUMP" >
+334-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+335            <intent-filter>
+335-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+336                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+336-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+336-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+337            </intent-filter>
+338            <intent-filter>
+338-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+339                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+339-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+339-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+340            </intent-filter>
+341            <intent-filter>
+341-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+342                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+342-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+342-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+343            </intent-filter>
+344            <intent-filter>
+344-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+345                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+345-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+345-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\78a0a8e2ee6a6f58e479b46914766cb1\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+346            </intent-filter>
+347        </receiver>
+348
+349        <meta-data
+349-->[com.google.android.gms:play-services-basement:16.0.1] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\69e82d996e79efc00ee360e94df9df86\transformed\play-services-basement-16.0.1\AndroidManifest.xml:23:9-25:69
+350            android:name="com.google.android.gms.version"
+350-->[com.google.android.gms:play-services-basement:16.0.1] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\69e82d996e79efc00ee360e94df9df86\transformed\play-services-basement-16.0.1\AndroidManifest.xml:24:13-58
+351            android:value="@integer/google_play_services_version" />
+351-->[com.google.android.gms:play-services-basement:16.0.1] C:\Users\Miller.DESKTOP-ER6737P\.gradle\caches\transforms-3\69e82d996e79efc00ee360e94df9df86\transformed\play-services-basement-16.0.1\AndroidManifest.xml:25:13-66
+352    </application>
+353
+354</manifest>

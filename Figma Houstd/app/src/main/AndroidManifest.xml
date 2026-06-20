@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.houstd.app">
+
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <application
+        android:name=".HoustdApp"
+        android:usesCleartextTraffic="true"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Houstd">
+
+        <!-- ENTRY POINT -->
+        <activity
+            android:name=".ui.auth.SplashActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Auth Flow -->
+        <activity android:name=".ui.auth.OnboardingActivity"
+            android:screenOrientation="portrait"/>
+        <activity android:name=".ui.auth.SignInActivity"
+            android:screenOrientation="portrait"/>
+        <activity android:name=".ui.auth.ResetPasswordActivity"
+            android:screenOrientation="portrait"/>
+        <activity android:name=".ui.auth.RegisterActivity"
+            android:screenOrientation="portrait"/>
+        <activity android:name=".ui.auth.OtpActivity"
+            android:screenOrientation="portrait"/>
+        <activity android:name=".ui.auth.PreferencesFormActivity"
+            android:screenOrientation="portrait"/>
+        <activity android:name=".ui.auth.NewPasswordActivity"
+            android:screenOrientation="portrait"/>
+
+        <!-- Student Flow -->
+        <activity android:name=".ui.student.StudentHomeActivity"
+            android:screenOrientation="portrait"/>
+        <activity android:name=".ui.student.PropertyDetailActivity"
+            android:screenOrientation="portrait"/>
+        <activity android:name=".ui.student.PaymentActivity"
+            android:screenOrientation="portrait"/>
+        <activity android:name=".ui.student.PaymentProofActivity"
+            android:screenOrientation="portrait"/>
+        <activity android:name=".ui.student.booking.AgreementActivity"
+            android:screenOrientation="portrait"/>
+        <activity android:name=".ui.student.booking.SignatureActivity"
+            android:screenOrientation="portrait"/>
+        <activity android:name=".ui.student.booking.IDUploadActivity"
+            android:screenOrientation="portrait"/>
+        <activity android:name=".ui.student.SearchActivity"
+            android:screenOrientation="portrait"/>
+        <activity android:name=".ui.student.booking.ContractViewActivity"
+            android:screenOrientation="portrait"/>
+        <activity android:name=".ui.student.TransactionHistoryActivity"
+            android:screenOrientation="portrait"/>
+
+        <activity android:name=".ui.admin.AdminUserDetailsActivity" />
+
+        <!-- Owner Flow -->
+        <activity android:name=".ui.owner.OwnerHomeActivity"
+            android:screenOrientation="portrait"/>
+        <activity android:name=".ui.owner.RequestDetailActivity"
+            android:screenOrientation="portrait"/>
+        <activity android:name=".ui.owner.AddPropertyActivity"
+            android:screenOrientation="portrait"/>
+        <activity android:name=".ui.owner.AddPropertyWizardActivity"
+            android:screenOrientation="portrait"/>
+        <activity android:name=".ui.chat.ChatHostActivity"
+            android:screenOrientation="portrait"/>
+
+        <!-- Admin Flow -->
+        <activity android:name=".ui.admin.AdminDashboardActivity"
+            android:screenOrientation="portrait"/>
+
+        <!-- Common Screens -->
+        <activity android:name=".ui.common.SuccessActivity"
+            android:screenOrientation="portrait"/>
+        <activity android:name=".ui.common.EditProfileActivity"
+            android:screenOrientation="portrait"/>
+        <activity android:name=".ui.common.ChangePasswordActivity"
+            android:screenOrientation="portrait"/>
+        <activity android:name=".ui.common.NotificationsActivity"
+            android:screenOrientation="portrait"/>
+            
+        <activity android:name=".ui.map.MapSelectionActivity"
+            android:screenOrientation="portrait"/>
+
+
+    </application>
+</manifest>

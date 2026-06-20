@@ -1,0 +1,278 @@
+[
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\item_chat_received.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\item_chat_received.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\fragment_admin_overview.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\fragment_admin_overview.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\dialog_leave_review.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\dialog_leave_review.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\item_admin_activity.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\item_admin_activity.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\activity_sign_in.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\activity_sign_in.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\activity_property_detail.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\activity_property_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\fragment_admin_logs.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\fragment_admin_logs.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\activity_otp.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\activity_otp.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\activity_reset_password.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\activity_reset_password.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\activity_notifications.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\activity_notifications.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\activity_payment.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\activity_payment.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\activity_onboarding.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\activity_onboarding.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\fragment_admin_properties.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\fragment_admin_properties.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\item_review.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\item_review.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\fragment_admin_requests.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\fragment_admin_requests.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\activity_admin_dashboard.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\activity_admin_dashboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\fragment_admin_more.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\fragment_admin_more.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\fragment_student_profile.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\fragment_student_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\item_chat_thread.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\item_chat_thread.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\activity_agreement.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\activity_agreement.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\activity_new_password.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\activity_new_password.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\item_image_pager.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\item_image_pager.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\fragment_owner_home.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\fragment_owner_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\activity_contract_view.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\activity_contract_view.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\fragment_my_booking.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\fragment_my_booking.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\fragment_admin_chat_inbox.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\fragment_admin_chat_inbox.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\activity_signature.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\activity_signature.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\fragment_admin_scans.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\fragment_admin_scans.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\activity_owner_home.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\activity_owner_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\activity_search.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\activity_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\activity_id_upload.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\activity_id_upload.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\activity_preferences_form.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\activity_preferences_form.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\activity_add_property_wizard.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\activity_add_property_wizard.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\item_user_admin.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\item_user_admin.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\activity_edit_profile.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\activity_edit_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\bottom_sheet_filter.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\bottom_sheet_filter.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\activity_admin_user_details.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\activity_admin_user_details.xml"
+    },
+    {
+        "merged": "com.houstd.app-mergeDebugResources-64:/layout/activity_sign_in.xml",
+        "source": "com.houstd.app-main-67:/layout/activity_sign_in.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\activity_success_premium.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\activity_success_premium.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\item_chat_system.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\item_chat_system.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\item_property_list.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\item_property_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\fragment_chat.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\fragment_chat.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\item_property_grid.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\item_property_grid.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\activity_payment_proof.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\activity_payment_proof.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\activity_request_detail.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\activity_request_detail.xml"
+    },
+    {
+        "merged": "com.houstd.app-mergeDebugResources-64:/layout/activity_register.xml",
+        "source": "com.houstd.app-main-67:/layout/activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\fragment_student_favorites.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\fragment_student_favorites.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\item_chat_sent.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\item_chat_sent.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\item_image_picker.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\item_image_picker.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\fragment_student_more.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\fragment_student_more.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\activity_chat_host.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\activity_chat_host.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\activity_student_home.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\activity_student_home.xml"
+    },
+    {
+        "merged": "com.houstd.app-mergeDebugResources-64:/layout/activity_splash.xml",
+        "source": "com.houstd.app-main-67:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\item_admin_scan.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\item_admin_scan.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\item_transaction.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\item_transaction.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\activity_splash.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\activity_add_property.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\activity_add_property.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\item_thumbnail.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\item_thumbnail.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\fragment_owner_reviews.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\fragment_owner_reviews.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\activity_success.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\activity_success.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\item_room_config.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\item_room_config.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\fragment_student_home.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\fragment_student_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\item_notification.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\item_notification.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\activity_map_selection.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\activity_map_selection.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\activity_change_password.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\activity_change_password.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\activity_transaction_history.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\activity_transaction_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\activity_register.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\fragment_admin_users.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\fragment_admin_users.xml"
+    },
+    {
+        "merged": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-mergeDebugResources-64:\\layout\\fragment_owner_requests.xml",
+        "source": "C:\\Users\\Miller.DESKTOP-ER6737P\\.gradle\\daemon\\8.4\\com.houstd.app-main-67:\\layout\\fragment_owner_requests.xml"
+    }
+]

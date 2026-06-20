@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Header -->
+        <View
+            android:id="@+id/headerBg"
+            android:layout_width="0dp"
+            android:layout_height="180dp"
+            android:background="@drawable/ic_header_illustration"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Greeting -->
+        <TextView android:id="@+id/tvGreetingHey"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="48dp" android:layout_marginStart="24dp"
+            android:text="Hey, " android:textColor="@color/text_primary"
+            android:textSize="22sp" android:fontFamily="@font/inter_regular"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <TextView android:id="@+id/tvGreetingName"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Mathew!" android:textColor="@color/text_primary"
+            android:textSize="22sp" android:fontFamily="@font/inter_bold"
+            app:layout_constraintTop_toTopOf="@id/tvGreetingHey"
+            app:layout_constraintBottom_toBottomOf="@id/tvGreetingHey"
+            app:layout_constraintStart_toEndOf="@id/tvGreetingHey" />
+
+        <ImageButton android:id="@+id/btnNotification"
+            android:layout_width="40dp" android:layout_height="40dp"
+            android:layout_marginTop="44dp" android:layout_marginEnd="8dp"
+            android:background="@drawable/bg_circle_white"
+            android:src="@drawable/ic_notification" android:padding="8dp"
+            android:contentDescription="Notifications"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/ivAvatar" />
+
+        <ImageView android:id="@+id/ivAvatar"
+            android:layout_width="40dp" android:layout_height="40dp"
+            android:layout_marginTop="44dp" android:layout_marginEnd="24dp"
+            android:background="@drawable/placeholder_avatar"
+            android:scaleType="centerCrop" android:contentDescription="Profile"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Reviews Section Label -->
+        <TextView android:id="@+id/tvReviewsLabel"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:layout_marginStart="24dp"
+            android:text="Property Reviews"
+            android:textColor="@color/text_primary" android:textSize="16sp"
+            android:fontFamily="@font/inter_bold"
+            app:layout_constraintTop_toBottomOf="@id/headerBg"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- Overall Rating Card -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/ratingCard"
+            android:layout_width="0dp"
+            android:layout_height="120dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="4dp"
+            app:cardBackgroundColor="@color/primary_dark"
+            app:layout_constraintTop_toBottomOf="@id/tvReviewsLabel"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/tvOverallRating"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="4.9"
+                    android:textColor="#FFFFFF"
+                    android:textSize="40sp"
+                    android:fontFamily="@font/inter_bold"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent" />
+
+                <LinearLayout
+                    android:id="@+id/starsRow"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:orientation="horizontal"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toTopOf="@id/tvTotalReviews"
+                    app:layout_constraintStart_toEndOf="@id/tvOverallRating"
+                    app:layout_constraintVertical_chainStyle="packed">
+
+                    <ImageView android:layout_width="18dp" android:layout_height="18dp"
+                        android:src="@drawable/ic_star" android:contentDescription="star" android:layout_marginEnd="2dp" />
+                    <ImageView android:layout_width="18dp" android:layout_height="18dp"
+                        android:src="@drawable/ic_star" android:contentDescription="star" android:layout_marginEnd="2dp" />
+                    <ImageView android:layout_width="18dp" android:layout_height="18dp"
+                        android:src="@drawable/ic_star" android:contentDescription="star" android:layout_marginEnd="2dp" />
+                    <ImageView android:layout_width="18dp" android:layout_height="18dp"
+                        android:src="@drawable/ic_star" android:contentDescription="star" android:layout_marginEnd="2dp" />
+                    <ImageView android:layout_width="18dp" android:layout_height="18dp"
+                        android:src="@drawable/ic_star" android:contentDescription="star" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvTotalReviews"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:text="From 128 reviews"
+                    android:textColor="#AAFFFFFF"
+                    android:textSize="12sp"
+                    android:fontFamily="@font/inter_regular"
+                    app:layout_constraintTop_toBottomOf="@id/starsRow"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toEndOf="@id/tvOverallRating" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Reviews RecyclerView -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvReviews"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            android:nestedScrollingEnabled="false"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            app:layout_constraintTop_toBottomOf="@id/ratingCard"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

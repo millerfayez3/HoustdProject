@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Houstd "H" letter logo as launcher foreground icon -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- White background circle area (safe zone) -->
+    <!-- H Letter - left vertical bar -->
+    <path
+        android:fillColor="#7DC241"
+        android:pathData="M30,28 L42,28 L42,80 L30,80 Z"/>
+    <!-- H Letter - right vertical bar -->
+    <path
+        android:fillColor="#7DC241"
+        android:pathData="M66,28 L78,28 L78,80 L66,80 Z"/>
+    <!-- H Letter - horizontal crossbar -->
+    <path
+        android:fillColor="#7DC241"
+        android:pathData="M30,48 L78,48 L78,60 L30,60 Z"/>
+
+</vector>

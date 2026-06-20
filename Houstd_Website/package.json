@@ -1,0 +1,17 @@
+{
+  "name": "houstd-website",
+  "version": "1.0.0",
+  "description": "Web version of the Houstd Android application.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "houstd",
+    "student-housing",
+    "node"
+  ],
+  "author": "",
+  "license": "MIT"
+}
